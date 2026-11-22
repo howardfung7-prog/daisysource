@@ -25,6 +25,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 I18N = os.path.join(ROOT, "i18n")
 WA = "8618174278678"
 EMAIL = "daisysource6@gmail.com"
+STORE = "https://www.aliexpress.com/store/1102898055"  # BUY NOW target on every detail page
 BASE = "https://daisysource.vip"
 
 LANGS = [("es", "ltr"), ("pt", "ltr"), ("fr", "ltr"), ("ja", "ltr"),
@@ -370,6 +371,10 @@ PAGE = r"""<!DOCTYPE html>
   .btn { display:inline-flex; align-items:center; gap:8px; padding:14px 22px; border-radius:9px; font-family:var(--disp); font-weight:700; font-size:15px; transition:transform .18s; }
   .btn:hover { transform:translateY(-2px); }
   .btn-wa { background:#25d366; color:#0a3d20; } .btn-am { background:var(--graphite); color:#fff; }
+  .cta { display:inline-flex; flex-direction:column; max-width:100%; margin:22px 0 12px; }
+  .cta .acts { margin:0 0 11px; }
+  .btn-buy { justify-content:center; background:#e11d2e; color:#fff; letter-spacing:.06em; }
+  .btn-buy:hover { background:#c4121f; }
   .note { font-family:var(--mono); font-size:12px; color:var(--ink-soft); }
   section.block { padding:40px 0; border-top:1px solid var(--line); }
   section.block h2 { font-size:24px; margin-bottom:18px; }
@@ -414,9 +419,12 @@ PAGE = r"""<!DOCTYPE html>
       <div class="meta"><span class="sold">@@SOLD@@</span><span>·</span><span>Factory-direct · wholesale</span></div>
       <div class="price"><span class="now">$@@NOW@@</span><span class="was">$@@WAS@@</span><span class="save">-@@SAVE@@%</span></div>
       <p class="lede">@@SHORT@@</p>
-      <div class="acts">
-        <a class="btn btn-wa" href="https://wa.me/@@WA@@?text=Inquiry%3A%20@@Q@@" target="_blank" rel="noopener">WhatsApp inquiry</a>
-        <a class="btn btn-am" href="mailto:@@EMAIL@@?subject=Inquiry%3A%20@@Q@@">Email us</a>
+      <div class="cta">
+        <div class="acts">
+          <a class="btn btn-wa" href="https://wa.me/@@WA@@?text=Inquiry%3A%20@@Q@@" target="_blank" rel="noopener">WhatsApp inquiry</a>
+          <a class="btn btn-am" href="mailto:@@EMAIL@@?subject=Inquiry%3A%20@@Q@@">Email us</a>
+        </div>
+        <a class="btn btn-buy" href="@@STORE@@" target="_blank" rel="noopener">BUY NOW</a>
       </div>
       <p class="note">// No online checkout — we quote &amp; ship directly. Reference price; confirmed on inquiry.</p>
     </div>
@@ -528,7 +536,7 @@ def gen():
             "@@NOW@@": p["now"], "@@WAS@@": p["was"], "@@SAVE@@": p["save"], "@@SOLD@@": esc(p["sold"]),
             "@@SHORT@@": esc(p["short"]), "@@OVERVIEW@@": esc(p["overview"]),
             "@@G1@@": imgs[0], "@@THUMBS@@": thumbs, "@@DETAILIMGS@@": detailimgs, "@@SPECROWS@@": specrows,
-            "@@WA@@": WA, "@@EMAIL@@": EMAIL, "@@Q@@": urllib.parse.quote(title),
+            "@@WA@@": WA, "@@EMAIL@@": EMAIL, "@@STORE@@": STORE, "@@Q@@": urllib.parse.quote(title),
         }
         page = PAGE
         for k, v in repl.items():

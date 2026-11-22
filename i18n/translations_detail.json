@@ -1555,5 +1555,14 @@
     "ko": "<td>작업장 측정</td>",
     "id": "<td>Pengukuran bengkel</td>",
     "ar": "<td>القياس في الورشة</td>"
+  },
+  ">BUY NOW</a>": {
+    "es": ">COMPRAR AHORA</a>",
+    "pt": ">COMPRAR AGORA</a>",
+    "fr": ">ACHETER MAINTENANT</a>",
+    "ja": ">今すぐ購入</a>",
+    "ko": ">지금 구매</a>",
+    "id": ">BELI SEKARANG</a>",
+    "ar": ">اشترِ الآن</a>"
   }
 }
