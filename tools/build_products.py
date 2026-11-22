@@ -426,7 +426,7 @@ PAGE = r"""<!DOCTYPE html>
         </div>
         <a class="btn btn-buy" href="@@STORE@@" target="_blank" rel="noopener">BUY NOW</a>
       </div>
-      <p class="note">// No online checkout — we quote &amp; ship directly. Reference price; confirmed on inquiry.</p>
+      <p class="note">// Retail: buy direct on our AliExpress store. Wholesale: contact us for a quote. Prices shown are for reference.</p>
     </div>
   </div>
 </div>

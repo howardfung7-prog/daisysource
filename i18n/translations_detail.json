@@ -8,15 +8,6 @@
     "id": "Langsung dari pabrik · grosir",
     "ar": "مباشرة من المصنع · بالجملة"
   },
-  "// No online checkout — we quote &amp; ship directly. Reference price; confirmed on inquiry.": {
-    "es": "// Sin pago en línea — cotizamos y enviamos directamente. Precio de referencia; se confirma en la consulta.",
-    "pt": "// Sem checkout online — cotamos e enviamos diretamente. Preço de referência; confirmado na consulta.",
-    "fr": "// Pas de paiement en ligne — nous devisons et expédions directement. Prix indicatif ; confirmé lors de la demande.",
-    "ja": "// オンライン決済なし — 直接お見積り・発送します。参考価格、お問い合わせ時に確定。",
-    "ko": "// 온라인 결제 없음 — 직접 견적하고 배송합니다. 참고 가격, 문의 시 확정.",
-    "id": "// Tanpa checkout online — kami memberi penawaran dan mengirim langsung. Harga referensi; dikonfirmasi saat permintaan.",
-    "ar": "// لا دفع إلكتروني — نُسعّر ونشحن مباشرة. سعر مرجعي؛ يُؤكَّد عند الاستفسار."
-  },
   "Product overview": {
     "es": "Descripción del producto",
     "pt": "Visão geral do produto",
@@ -1564,5 +1555,14 @@
     "ko": ">지금 구매</a>",
     "id": ">BELI SEKARANG</a>",
     "ar": ">اشترِ الآن</a>"
+  },
+  "// Retail: buy direct on our AliExpress store. Wholesale: contact us for a quote. Prices shown are for reference.": {
+    "es": "// Minorista: compre directamente en nuestra tienda de AliExpress. Mayorista: contáctenos para una cotización. Los precios mostrados son de referencia.",
+    "pt": "// Varejo: compre direto em nossa loja no AliExpress. Atacado: fale conosco para um orçamento. Os preços exibidos são de referência.",
+    "fr": "// Au détail : achetez directement sur notre boutique AliExpress. En gros : contactez-nous pour un devis. Les prix affichés sont indicatifs.",
+    "ja": "// 小売:当店のAliExpressストアで直接ご購入いただけます。卸売:お見積りはお問い合わせください。表示価格は参考価格です。",
+    "ko": "// 소매: 당사 AliExpress 스토어에서 바로 구매하세요. 도매: 견적은 문의해 주세요. 표시 가격은 참고용입니다.",
+    "id": "// Eceran: beli langsung di toko AliExpress kami. Grosir: hubungi kami untuk penawaran harga. Harga yang ditampilkan hanya sebagai referensi.",
+    "ar": "// التجزئة: اشترِ مباشرةً من متجرنا على AliExpress. الجملة: تواصل معنا للحصول على عرض سعر. الأسعار المعروضة استرشادية."
   }
 }
