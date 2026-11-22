@@ -872,22 +872,22 @@
     "id": "Kawat Solder KEK 60/40 50g",
     "ar": "سلك لحام KEK 60/40 50g"
   },
-  "10ml no-clean flux for BGA, PCB & SMD IC rework and electronics repair.": {
+  "10ml no-clean flux for BGA, PCB &amp; SMD IC rework and electronics repair.": {
     "es": "Flux sin limpieza de 10 ml para retrabajo de BGA, PCB y SMD y reparación electrónica.",
     "pt": "Fluxo sem limpeza de 10 ml para retrabalho de BGA, PCB e SMD e reparo eletrônico.",
-    "fr": "Flux sans nettoyage de 10 ml pour reprise BGA, PCB & SMD et réparation électronique.",
+    "fr": "Flux sans nettoyage de 10 ml pour reprise BGA, PCB &amp; SMD et réparation électronique.",
     "ja": "BGA・PCB・SMD ICのやり直しと電子機器修理向けの10ml無洗浄フラックス。",
     "ko": "BGA, PCB, SMD IC 리워크 및 전자 수리를 위한 10ml 무세척 플럭스.",
-    "id": "Fluks no-clean 10ml untuk rework BGA, PCB & SMD dan perbaikan elektronik.",
+    "id": "Fluks no-clean 10ml untuk rework BGA, PCB &amp; SMD dan perbaikan elektronik.",
     "ar": "معجون لحام 10ml بدون تنظيف لإعادة عمل BGA وPCB وSMD وإصلاح الإلكترونيات."
   },
-  "30mL flux in NC-559/558, RMA-223 and NC-218 formulas, with plunger & tips.": {
+  "30mL flux in NC-559/558, RMA-223 and NC-218 formulas, with plunger &amp; tips.": {
     "es": "Flux de 30 ml en fórmulas NC-559/558, RMA-223 y NC-218, con émbolo y puntas.",
     "pt": "Fluxo de 30 ml nas fórmulas NC-559/558, RMA-223 e NC-218, com êmbolo e pontas.",
     "fr": "Flux de 30 ml en formules NC-559/558, RMA-223 et NC-218, avec piston et embouts.",
     "ja": "NC-559/558・RMA-223・NC-218処方の30mlフラックス、プランジャーとチップ付き。",
     "ko": "NC-559/558, RMA-223, NC-218 포뮬러 30ml 플럭스, 플런저·팁 포함.",
-    "id": "Fluks 30ml dalam formula NC-559/558, RMA-223 dan NC-218, dengan plunger & tip.",
+    "id": "Fluks 30ml dalam formula NC-559/558, RMA-223 dan NC-218, dengan plunger &amp; tip.",
     "ar": "معجون لحام 30ml بتركيبات NC-559/558 وRMA-223 وNC-218، مع مكبس وأطراف."
   },
   "30g rosin flux paste for PCB repair, wire tinning and soldering.": {
@@ -908,76 +908,76 @@
     "id": "Balok rosin padat tradisional untuk pelapisan timah kawat dan solder DIY.",
     "ar": "كتلة راتنج صلب تقليدية لتقصدير الأسلاك واللحام اليدوي."
   },
-  "Sn99Ag0.3Cu0.7 lead-free paste, 50g syringe with needles & push rod.": {
+  "Sn99Ag0.3Cu0.7 lead-free paste, 50g syringe with needles &amp; push rod.": {
     "es": "Pasta sin plomo Sn99Ag0.3Cu0.7, jeringa de 50 g con agujas y émbolo.",
     "pt": "Pasta sem chumbo Sn99Ag0.3Cu0.7, seringa de 50 g com agulhas e êmbolo.",
     "fr": "Pâte sans plomb Sn99Ag0.3Cu0.7, seringue de 50 g avec aiguilles et piston.",
     "ja": "Sn99Ag0.3Cu0.7 無鉛ペースト、針とプッシュロッド付き50gシリンジ。",
     "ko": "Sn99Ag0.3Cu0.7 무연 페이스트, 바늘·푸시로드 포함 50g 주사기.",
-    "id": "Pasta bebas timbal Sn99Ag0.3Cu0.7, jarum suntik 50g dengan jarum & push rod.",
+    "id": "Pasta bebas timbal Sn99Ag0.3Cu0.7, jarum suntik 50g dengan jarum &amp; push rod.",
     "ar": "معجون خالٍ من الرصاص Sn99Ag0.3Cu0.7، حقنة 50g مع إبر وقضيب دفع."
   },
-  "Sn99Ag0.3Cu0.7 lead-free paste, 35g syringe with needles & push rod.": {
+  "Sn99Ag0.3Cu0.7 lead-free paste, 35g syringe with needles &amp; push rod.": {
     "es": "Pasta sin plomo Sn99Ag0.3Cu0.7, jeringa de 35 g con agujas y émbolo.",
     "pt": "Pasta sem chumbo Sn99Ag0.3Cu0.7, seringa de 35 g com agulhas e êmbolo.",
     "fr": "Pâte sans plomb Sn99Ag0.3Cu0.7, seringue de 35 g avec aiguilles et piston.",
     "ja": "Sn99Ag0.3Cu0.7 無鉛ペースト、針とプッシュロッド付き35gシリンジ。",
     "ko": "Sn99Ag0.3Cu0.7 무연 페이스트, 바늘·푸시로드 포함 35g 주사기.",
-    "id": "Pasta bebas timbal Sn99Ag0.3Cu0.7, jarum suntik 35g dengan jarum & push rod.",
+    "id": "Pasta bebas timbal Sn99Ag0.3Cu0.7, jarum suntik 35g dengan jarum &amp; push rod.",
     "ar": "معجون خالٍ من الرصاص Sn99Ag0.3Cu0.7، حقنة 35g مع إبر وقضيب دفع."
   },
-  "Sn99Ag0.3Cu0.7 lead-free paste, 20g syringe with needles & push rod.": {
+  "Sn99Ag0.3Cu0.7 lead-free paste, 20g syringe with needles &amp; push rod.": {
     "es": "Pasta sin plomo Sn99Ag0.3Cu0.7, jeringa de 20 g con agujas y émbolo.",
     "pt": "Pasta sem chumbo Sn99Ag0.3Cu0.7, seringa de 20 g com agulhas e êmbolo.",
     "fr": "Pâte sans plomb Sn99Ag0.3Cu0.7, seringue de 20 g avec aiguilles et piston.",
     "ja": "Sn99Ag0.3Cu0.7 無鉛ペースト、針とプッシュロッド付き20gシリンジ。",
     "ko": "Sn99Ag0.3Cu0.7 무연 페이스트, 바늘·푸시로드 포함 20g 주사기.",
-    "id": "Pasta bebas timbal Sn99Ag0.3Cu0.7, jarum suntik 20g dengan jarum & push rod.",
+    "id": "Pasta bebas timbal Sn99Ag0.3Cu0.7, jarum suntik 20g dengan jarum &amp; push rod.",
     "ar": "معجون خالٍ من الرصاص Sn99Ag0.3Cu0.7، حقنة 20g مع إبر وقضيب دفع."
   },
-  "Sn96.5Ag3.0Cu0.5, 20-38µm powder, 50g jar for SMT & PCB assembly.": {
+  "Sn96.5Ag3.0Cu0.5, 20-38µm powder, 50g jar for SMT &amp; PCB assembly.": {
     "es": "Sn96.5Ag3.0Cu0.5, polvo de 20-38 µm, bote de 50 g para montaje SMT y PCB.",
     "pt": "Sn96.5Ag3.0Cu0.5, pó de 20-38 µm, pote de 50 g para montagem SMT e PCB.",
     "fr": "Sn96.5Ag3.0Cu0.5, poudre de 20-38 µm, pot de 50 g pour assemblage SMT et PCB.",
     "ja": "Sn96.5Ag3.0Cu0.5、20-38µm粉末、SMT・PCB実装向け50gジャー。",
     "ko": "Sn96.5Ag3.0Cu0.5, 20-38µm 분말, SMT·PCB 조립용 50g 용기.",
-    "id": "Sn96.5Ag3.0Cu0.5, bubuk 20-38µm, toples 50g untuk perakitan SMT & PCB.",
+    "id": "Sn96.5Ag3.0Cu0.5, bubuk 20-38µm, toples 50g untuk perakitan SMT &amp; PCB.",
     "ar": "Sn96.5Ag3.0Cu0.5، مسحوق 20-38µm، علبة 50g لتجميع SMT وPCB."
   },
-  "Lead-free SAC305, 500g, for SMT stencil printing & reflow (RoHS).": {
+  "Lead-free SAC305, 500g, for SMT stencil printing &amp; reflow (RoHS).": {
     "es": "SAC305 sin plomo, 500 g, para impresión por estarcido SMT y reflujo (RoHS).",
     "pt": "SAC305 sem chumbo, 500 g, para impressão por estêncil SMT e refluxo (RoHS).",
     "fr": "SAC305 sans plomb, 500 g, pour impression au pochoir SMT et refusion (RoHS).",
     "ja": "無鉛SAC305、500g、SMTステンシル印刷・リフロー向け（RoHS）。",
     "ko": "무연 SAC305, 500g, SMT 스텐실 인쇄·리플로우용 (RoHS).",
-    "id": "SAC305 bebas timbal, 500g, untuk pencetakan stensil SMT & reflow (RoHS).",
+    "id": "SAC305 bebas timbal, 500g, untuk pencetakan stensil SMT &amp; reflow (RoHS).",
     "ar": "SAC305 خالٍ من الرصاص، 500g، لطباعة استنسل SMT وإعادة الانصهار (RoHS)."
   },
-  "Leaded 63/37 solder paste, 500g, for PCB, SMT, BGA & IC repair.": {
+  "Leaded 63/37 solder paste, 500g, for PCB, SMT, BGA &amp; IC repair.": {
     "es": "Pasta de soldadura con plomo 63/37, 500 g, para reparación de PCB, SMT, BGA e IC.",
     "pt": "Pasta de solda com chumbo 63/37, 500 g, para reparo de PCB, SMT, BGA e IC.",
     "fr": "Pâte à souder au plomb 63/37, 500 g, pour réparation PCB, SMT, BGA et IC.",
     "ja": "有鉛63/37ソルダーペースト、500g、PCB・SMT・BGA・IC修理向け。",
     "ko": "유연 63/37 솔더 페이스트, 500g, PCB, SMT, BGA, IC 수리용.",
-    "id": "Pasta solder bertimbal 63/37, 500g, untuk perbaikan PCB, SMT, BGA & IC.",
+    "id": "Pasta solder bertimbal 63/37, 500g, untuk perbaikan PCB, SMT, BGA &amp; IC.",
     "ar": "معجون لحام بالرصاص 63/37، 500g، لإصلاح PCB وSMT وBGA وIC."
   },
-  "Sn63 rosin-core wire, Ø0.8/1.0mm, 50g, for PCB & electronics repair.": {
+  "Sn63 rosin-core wire, Ø0.8/1.0mm, 50g, for PCB &amp; electronics repair.": {
     "es": "Alambre Sn63 con núcleo de colofonia, Ø0.8/1.0 mm, 50 g, para reparación de PCB y electrónica.",
     "pt": "Fio Sn63 com núcleo de breu, Ø0.8/1.0 mm, 50 g, para reparo de PCB e eletrônica.",
     "fr": "Fil Sn63 à âme de colophane, Ø0,8/1,0 mm, 50 g, pour réparation PCB et électronique.",
     "ja": "Sn63ヤニ入り線、Ø0.8/1.0mm、50g、PCB・電子機器修理向け。",
     "ko": "Sn63 로진 코어 와이어, Ø0.8/1.0mm, 50g, PCB·전자 수리용.",
-    "id": "Kawat Sn63 inti rosin, Ø0.8/1.0mm, 50g, untuk perbaikan PCB & elektronik.",
+    "id": "Kawat Sn63 inti rosin, Ø0.8/1.0mm, 50g, untuk perbaikan PCB &amp; elektronik.",
     "ar": "سلك Sn63 بقلب راتنجي، Ø0.8/1.0mm، 50g، لإصلاح PCB والإلكترونيات."
   },
-  "Sn63 rosin-core wire, Ø0.8/1.0mm, 3m tube, for PCB & electronics repair.": {
+  "Sn63 rosin-core wire, Ø0.8/1.0mm, 3m tube, for PCB &amp; electronics repair.": {
     "es": "Alambre Sn63 con núcleo de colofonia, Ø0.8/1.0 mm, tubo de 3 m, para reparación de PCB y electrónica.",
     "pt": "Fio Sn63 com núcleo de breu, Ø0.8/1.0 mm, tubo de 3 m, para reparo de PCB e eletrônica.",
     "fr": "Fil Sn63 à âme de colophane, Ø0,8/1,0 mm, tube de 3 m, pour réparation PCB et électronique.",
     "ja": "Sn63ヤニ入り線、Ø0.8/1.0mm、3mチューブ、PCB・電子機器修理向け。",
     "ko": "Sn63 로진 코어 와이어, Ø0.8/1.0mm, 3m 튜브, PCB·전자 수리용.",
-    "id": "Kawat Sn63 inti rosin, Ø0.8/1.0mm, tabung 3m, untuk perbaikan PCB & elektronik.",
+    "id": "Kawat Sn63 inti rosin, Ø0.8/1.0mm, tabung 3m, untuk perbaikan PCB &amp; elektronik.",
     "ar": "سلك Sn63 بقلب راتنجي، Ø0.8/1.0mm، أنبوب 3m، لإصلاح PCB والإلكترونيات."
   },
   "Lead-free Sn99.3Cu0.7 wire, Ø0.8/1.0mm, 3m tube, rosin flux core.": {
@@ -1024,5 +1024,284 @@
     "ko": "60/40 주석-납 와이어, Ø0.8/1.0mm, 50g 롤, 2.0% 로진 플럭스 코어.",
     "id": "Kawat timah-timbal 60/40, Ø0.8/1.0mm, gulungan 50g, inti fluks rosin 2.0%.",
     "ar": "سلك قصدير-رصاص 60/40، Ø0.8/1.0mm، لفة 50g، قلب راتنجي 2.0%."
+  },
+  "KEK 10mL Soldering Flux Paste (Multi-Formula)": {
+    "es": "Pasta de flux de soldadura KEK 10mL (multifórmula)",
+    "pt": "Pasta de fluxo de solda KEK 10mL (multifórmula)",
+    "fr": "Pâte de flux à souder KEK 10 ml (multi-formule)",
+    "ja": "KEK 10mL フラックスペースト（マルチ処方）",
+    "ko": "KEK 10mL 플럭스 페이스트 (멀티 포뮬러)",
+    "id": "Pasta Fluks Solder KEK 10mL (Multi-Formula)",
+    "ar": "معجون لحام KEK 10mL (متعدد التركيبات)"
+  },
+  "10mL KEK flux in NC-559, NC-558, RMA-223 or NC-218 formula for BGA &amp; PCB rework.": {
+    "es": "Flux KEK de 10 ml en fórmula NC-559, NC-558, RMA-223 o NC-218 para retrabajo de BGA y PCB.",
+    "pt": "Fluxo KEK de 10 ml na fórmula NC-559, NC-558, RMA-223 ou NC-218 para retrabalho de BGA e PCB.",
+    "fr": "Flux KEK de 10 ml en formule NC-559, NC-558, RMA-223 ou NC-218 pour la reprise BGA et PCB.",
+    "ja": "NC-559・NC-558・RMA-223・NC-218から選べる10mlのKEKフラックス。BGA・PCBのやり直しに。",
+    "ko": "NC-559, NC-558, RMA-223, NC-218 중 선택하는 10mL KEK 플럭스, BGA·PCB 리워크용.",
+    "id": "Fluks KEK 10mL dalam formula NC-559, NC-558, RMA-223 atau NC-218 untuk rework BGA dan PCB.",
+    "ar": "معجون KEK سعة 10 مل بتركيبة NC-559 أو NC-558 أو RMA-223 أو NC-218 لإعادة عمل BGA وPCB."
+  },
+  "KEK NC-559-ASM Flux Paste Kit (2 x 10mL)": {
+    "es": "Kit de pasta de flux KEK NC-559-ASM (2 x 10mL)",
+    "pt": "Kit de pasta de fluxo KEK NC-559-ASM (2 x 10mL)",
+    "fr": "Kit de pâte de flux KEK NC-559-ASM (2 x 10 ml)",
+    "ja": "KEK NC-559-ASM フラックスペーストキット（2 x 10mL）",
+    "ko": "KEK NC-559-ASM 플럭스 페이스트 키트 (2 x 10mL)",
+    "id": "Kit Pasta Fluks KEK NC-559-ASM (2 x 10mL)",
+    "ar": "طقم معجون لحام KEK NC-559-ASM (2 x 10mL)"
+  },
+  "Two 10mL NC-559-ASM cartridges with one plunger and two dispensing tips.": {
+    "es": "Dos cartuchos NC-559-ASM de 10 ml con un émbolo y dos puntas dosificadoras.",
+    "pt": "Dois cartuchos NC-559-ASM de 10 ml com um êmbolo e duas pontas dosadoras.",
+    "fr": "Deux cartouches NC-559-ASM de 10 ml avec un piston et deux embouts de dosage.",
+    "ja": "10mlのNC-559-ASMカートリッジ2本、プランジャー1本とディスペンスチップ2個付き。",
+    "ko": "10mL NC-559-ASM 카트리지 2개, 플런저 1개와 디스펜싱 팁 2개 포함.",
+    "id": "Dua kartrid NC-559-ASM 10mL dengan satu plunger dan dua tip dispensing.",
+    "ar": "خرطوشتان NC-559-ASM سعة 10 مل مع مكبس واحد وطرفي توزيع."
+  },
+  "KEK NC-218-ASM Soldering Flux Paste 100g Jar": {
+    "es": "Pasta de flux de soldadura KEK NC-218-ASM bote de 100g",
+    "pt": "Pasta de fluxo de solda KEK NC-218-ASM pote de 100g",
+    "fr": "Pâte de flux à souder KEK NC-218-ASM pot de 100 g",
+    "ja": "KEK NC-218-ASM フラックスペースト 100gジャー",
+    "ko": "KEK NC-218-ASM 플럭스 페이스트 100g 용기",
+    "id": "Pasta Fluks Solder KEK NC-218-ASM Toples 100g",
+    "ar": "معجون لحام KEK NC-218-ASM علبة 100g"
+  },
+  "100g NC-218-ASM flux jar for BGA and PCB rework, effective on oxidized surfaces.": {
+    "es": "Bote de flux NC-218-ASM de 100 g para retrabajo de BGA y PCB, eficaz en superficies oxidadas.",
+    "pt": "Pote de fluxo NC-218-ASM de 100 g para retrabalho de BGA e PCB, eficaz em superfícies oxidadas.",
+    "fr": "Pot de flux NC-218-ASM de 100 g pour la reprise BGA et PCB, efficace sur surfaces oxydées.",
+    "ja": "BGA・PCBのやり直し向けNC-218-ASMフラックス100gジャー。酸化面にも効果的。",
+    "ko": "BGA·PCB 리워크용 NC-218-ASM 플럭스 100g 용기, 산화된 표면에도 효과적.",
+    "id": "Toples fluks NC-218-ASM 100g untuk rework BGA dan PCB, efektif pada permukaan teroksidasi.",
+    "ar": "علبة معجون NC-218-ASM بوزن 100g لإعادة عمل BGA وPCB، فعّالة على الأسطح المؤكسدة."
+  },
+  "DP6040-T46 Sn60Pb40 Solder Paste 200g Jar": {
+    "es": "Pasta de soldadura DP6040-T46 Sn60Pb40 bote de 200g",
+    "pt": "Pasta de solda DP6040-T46 Sn60Pb40 pote de 200g",
+    "fr": "Pâte à souder DP6040-T46 Sn60Pb40 pot de 200 g",
+    "ja": "DP6040-T46 Sn60Pb40 ソルダーペースト 200gジャー",
+    "ko": "DP6040-T46 Sn60Pb40 솔더 페이스트 200g 용기",
+    "id": "Pasta Solder DP6040-T46 Sn60Pb40 Toples 200g",
+    "ar": "معجون لحام DP6040-T46 Sn60Pb40 علبة 200g"
+  },
+  "Sn60/Pb40 tin-lead paste, -400/+635 mesh powder, 200g jar for PCB assembly.": {
+    "es": "Pasta estaño-plomo Sn60/Pb40, polvo de malla -400/+635, bote de 200 g para montaje de PCB.",
+    "pt": "Pasta estanho-chumbo Sn60/Pb40, pó de malha -400/+635, pote de 200 g para montagem de PCB.",
+    "fr": "Pâte étain-plomb Sn60/Pb40, poudre maille -400/+635, pot de 200 g pour l&#x27;assemblage PCB.",
+    "ja": "Sn60/Pb40 スズ鉛ペースト、-400/+635メッシュ粉末、PCB実装向け200gジャー。",
+    "ko": "Sn60/Pb40 주석-납 페이스트, -400/+635 메시 분말, PCB 조립용 200g 용기.",
+    "id": "Pasta timah-timbal Sn60/Pb40, bubuk mesh -400/+635, toples 200g untuk perakitan PCB.",
+    "ar": "معجون قصدير-رصاص Sn60/Pb40، مسحوق شبكة -400/+635، علبة 200g لتجميع PCB."
+  },
+  "DP0307-8011 Sn99Ag0.3Cu0.7 Solder Paste 500g Jar": {
+    "es": "Pasta de soldadura DP0307-8011 Sn99Ag0.3Cu0.7 bote de 500g",
+    "pt": "Pasta de solda DP0307-8011 Sn99Ag0.3Cu0.7 pote de 500g",
+    "fr": "Pâte à souder DP0307-8011 Sn99Ag0.3Cu0.7 pot de 500 g",
+    "ja": "DP0307-8011 Sn99Ag0.3Cu0.7 ソルダーペースト 500gジャー",
+    "ko": "DP0307-8011 Sn99Ag0.3Cu0.7 솔더 페이스트 500g 용기",
+    "id": "Pasta Solder DP0307-8011 Sn99Ag0.3Cu0.7 Toples 500g",
+    "ar": "معجون لحام DP0307-8011 Sn99Ag0.3Cu0.7 علبة 500g"
+  },
+  "Lead-free SAC0307 paste, 500g jar for SMT stencil printing and assembly.": {
+    "es": "Pasta SAC0307 sin plomo, bote de 500 g para impresión por estarcido SMT y montaje.",
+    "pt": "Pasta SAC0307 sem chumbo, pote de 500 g para impressão por estêncil SMT e montagem.",
+    "fr": "Pâte SAC0307 sans plomb, pot de 500 g pour l&#x27;impression au pochoir SMT et l&#x27;assemblage.",
+    "ja": "無鉛SAC0307ペースト、SMTステンシル印刷・実装向け500gジャー。",
+    "ko": "무연 SAC0307 페이스트, SMT 스텐실 인쇄·조립용 500g 용기.",
+    "id": "Pasta SAC0307 bebas timbal, toples 500g untuk pencetakan stensil SMT dan perakitan.",
+    "ar": "معجون SAC0307 خالٍ من الرصاص، علبة 500g لطباعة استنسل SMT والتجميع."
+  },
+  "SFDER UV Curing Solder Mask Ink 10cc": {
+    "es": "Tinta de máscara de soldadura UV SFDER 10cc",
+    "pt": "Tinta de máscara de solda UV SFDER 10cc",
+    "fr": "Encre de vernis épargne UV SFDER 10cc",
+    "ja": "SFDER UV硬化ソルダーレジストインク 10cc",
+    "ko": "SFDER UV 경화 솔더 마스크 잉크 10cc",
+    "id": "Tinta Solder Mask UV SFDER 10cc",
+    "ar": "حبر قناع اللحام بالأشعة فوق البنفسجية SFDER 10cc"
+  },
+  "UV-curing PCB solder mask, 10cc, in blue, green, red, white, black or yellow.": {
+    "es": "Máscara de soldadura UV para PCB, 10cc, en azul, verde, rojo, blanco, negro o amarillo.",
+    "pt": "Máscara de solda UV para PCB, 10cc, em azul, verde, vermelho, branco, preto ou amarelo.",
+    "fr": "Vernis épargne UV pour PCB, 10cc, en bleu, vert, rouge, blanc, noir ou jaune.",
+    "ja": "UV硬化型PCBソルダーレジスト、10cc。青・緑・赤・白・黒・黄から選択。",
+    "ko": "UV 경화 PCB 솔더 마스크, 10cc, 파랑·초록·빨강·흰색·검정·노랑.",
+    "id": "Solder mask PCB UV, 10cc, warna biru, hijau, merah, putih, hitam atau kuning.",
+    "ar": "قناع لحام PCB يتصلب بالأشعة فوق البنفسجية، 10cc، بالأزرق أو الأخضر أو الأحمر أو الأبيض أو الأسود أو الأصفر."
+  },
+  "BEST BST-UVH900 UV Solder Mask Ink 10cc": {
+    "es": "Tinta de máscara de soldadura UV BEST BST-UVH900 10cc",
+    "pt": "Tinta de máscara de solda UV BEST BST-UVH900 10cc",
+    "fr": "Encre de vernis épargne UV BEST BST-UVH900 10cc",
+    "ja": "BEST BST-UVH900 UVソルダーレジストインク 10cc",
+    "ko": "BEST BST-UVH900 UV 솔더 마스크 잉크 10cc",
+    "id": "Tinta Solder Mask UV BEST BST-UVH900 10cc",
+    "ar": "حبر قناع اللحام UV من BEST BST-UVH900 10cc"
+  },
+  "UV-curing PCB solder mask, 10cc, in yellow, black, blue or red.": {
+    "es": "Máscara de soldadura UV para PCB, 10cc, en amarillo, negro, azul o rojo.",
+    "pt": "Máscara de solda UV para PCB, 10cc, em amarelo, preto, azul ou vermelho.",
+    "fr": "Vernis épargne UV pour PCB, 10cc, en jaune, noir, bleu ou rouge.",
+    "ja": "UV硬化型PCBソルダーレジスト、10cc。黄・黒・青・赤から選択。",
+    "ko": "UV 경화 PCB 솔더 마스크, 10cc, 노랑·검정·파랑·빨강.",
+    "id": "Solder mask PCB UV, 10cc, warna kuning, hitam, biru atau merah.",
+    "ar": "قناع لحام PCB يتصلب بالأشعة فوق البنفسجية، 10cc، بالأصفر أو الأسود أو الأزرق أو الأحمر."
+  },
+  "RELIFE RL-UVH901G UV Solder Mask Ink 10cc (Green)": {
+    "es": "Tinta de máscara de soldadura UV RELIFE RL-UVH901G 10cc (verde)",
+    "pt": "Tinta de máscara de solda UV RELIFE RL-UVH901G 10cc (verde)",
+    "fr": "Encre de vernis épargne UV RELIFE RL-UVH901G 10cc (vert)",
+    "ja": "RELIFE RL-UVH901G UVソルダーレジストインク 10cc（グリーン）",
+    "ko": "RELIFE RL-UVH901G UV 솔더 마스크 잉크 10cc (그린)",
+    "id": "Tinta Solder Mask UV RELIFE RL-UVH901G 10cc (Hijau)",
+    "ar": "حبر قناع اللحام UV من RELIFE RL-UVH901G 10cc (أخضر)"
+  },
+  "Green UV-curing PCB solder mask, 10cc bottle, for repair and protection.": {
+    "es": "Máscara de soldadura UV verde para PCB, frasco de 10cc, para reparación y protección.",
+    "pt": "Máscara de solda UV verde para PCB, frasco de 10cc, para reparo e proteção.",
+    "fr": "Vernis épargne UV vert pour PCB, flacon de 10cc, pour la réparation et la protection.",
+    "ja": "緑色のUV硬化型PCBソルダーレジスト、10ccボトル。修理と保護に。",
+    "ko": "녹색 UV 경화 PCB 솔더 마스크, 10cc 병, 수리 및 보호용.",
+    "id": "Solder mask PCB UV hijau, botol 10cc, untuk perbaikan dan perlindungan.",
+    "ar": "قناع لحام PCB أخضر يتصلب بالأشعة فوق البنفسجية، زجاجة 10cc، للإصلاح والحماية."
+  },
+  "SAC305 Lead-Free BGA Solder Balls 25,000 pcs (11 Sizes)": {
+    "es": "Bolas de soldadura BGA sin plomo SAC305, 25.000 uds (11 tamaños)",
+    "pt": "Esferas de solda BGA sem chumbo SAC305, 25.000 unid. (11 tamanhos)",
+    "fr": "Billes de soudure BGA sans plomb SAC305, 25 000 pcs (11 tailles)",
+    "ja": "SAC305 無鉛BGAはんだボール 25,000個（11サイズ）",
+    "ko": "SAC305 무연 BGA 솔더 볼 25,000개 (11가지 크기)",
+    "id": "Bola Solder BGA Bebas Timbal SAC305 25.000 pcs (11 Ukuran)",
+    "ar": "كرات لحام BGA خالية من الرصاص SAC305، 25,000 قطعة (11 مقاسًا)"
+  },
+  "Sn96.5Ag3Cu0.5 reballing balls, 0.2-0.76mm, 25,000 pcs in 11 sizes.": {
+    "es": "Bolas de reballing Sn96.5Ag3Cu0.5, 0,2-0,76 mm, 25.000 uds en 11 tamaños.",
+    "pt": "Esferas de reballing Sn96.5Ag3Cu0.5, 0,2-0,76 mm, 25.000 unid. em 11 tamanhos.",
+    "fr": "Billes de rebillage Sn96.5Ag3Cu0.5, 0,2-0,76 mm, 25 000 pcs en 11 tailles.",
+    "ja": "Sn96.5Ag3Cu0.5 リボール用ボール、0.2-0.76mm、11サイズ計25,000個。",
+    "ko": "Sn96.5Ag3Cu0.5 리볼링 볼, 0.2-0.76mm, 11가지 크기 25,000개.",
+    "id": "Bola reballing Sn96.5Ag3Cu0.5, 0,2-0,76mm, 25.000 pcs dalam 11 ukuran.",
+    "ar": "كرات إعادة تكوير Sn96.5Ag3Cu0.5، 0.2-0.76 مم، 25,000 قطعة بـ11 مقاسًا."
+  },
+  "BST-318 Self-Adjusting Wire Stripper and Cutter (0.5-6mm²)": {
+    "es": "Pelacables y cortador autoajustable BST-318 (0,5-6 mm²)",
+    "pt": "Descascador e cortador de fios autoajustável BST-318 (0,5-6 mm²)",
+    "fr": "Pince à dénuder et coupe-fil autoréglable BST-318 (0,5-6 mm²)",
+    "ja": "BST-318 自動調整ワイヤーストリッパー＆カッター（0.5-6mm²）",
+    "ko": "BST-318 자동 조절 와이어 스트리퍼 및 커터 (0.5-6mm²)",
+    "id": "Pengupas dan Pemotong Kabel Otomatis BST-318 (0,5-6mm²)",
+    "ar": "قشّارة وقاطعة أسلاك ذاتية الضبط BST-318 (0.5-6 مم²)"
+  },
+  "Self-adjusting stripping pliers for 0.5-6mm² cable, with built-in cutter.": {
+    "es": "Pelacables autoajustable para cable de 0,5-6 mm², con cortador integrado.",
+    "pt": "Alicate descascador autoajustável para cabo de 0,5-6 mm², com cortador integrado.",
+    "fr": "Pince à dénuder autoréglable pour câble de 0,5-6 mm², avec coupe-fil intégré.",
+    "ja": "0.5-6mm²ケーブル対応の自動調整ストリッパー、カッター内蔵。",
+    "ko": "0.5-6mm² 케이블용 자동 조절 스트리퍼, 커터 내장.",
+    "id": "Tang pengupas otomatis untuk kabel 0,5-6mm², dengan pemotong terpadu.",
+    "ar": "زرادية تقشير ذاتية الضبط لكابلات 0.5-6 مم² مع قاطعة مدمجة."
+  },
+  "BEST BST-1042 Spring-Loaded Wire Stripper": {
+    "es": "Pelacables con resorte BEST BST-1042",
+    "pt": "Descascador de fios com mola BEST BST-1042",
+    "fr": "Pince à dénuder à ressort BEST BST-1042",
+    "ja": "BEST BST-1042 スプリング式ワイヤーストリッパー",
+    "ko": "BEST BST-1042 스프링식 와이어 스트리퍼",
+    "id": "Pengupas Kabel Pegas BEST BST-1042",
+    "ar": "قشّارة أسلاك بنابض BEST BST-1042"
+  },
+  "Spring-loaded manual wire stripping pliers for electronics repair and DIY wiring.": {
+    "es": "Pelacables manual con resorte para reparación electrónica y cableado DIY.",
+    "pt": "Alicate descascador manual com mola para reparo eletrônico e fiação DIY.",
+    "fr": "Pince à dénuder manuelle à ressort pour la réparation électronique et le câblage DIY.",
+    "ja": "電子機器修理やDIY配線向けのスプリング式手動ワイヤーストリッパー。",
+    "ko": "전자 수리 및 DIY 배선용 스프링식 수동 와이어 스트리퍼.",
+    "id": "Tang pengupas kabel manual berpegas untuk perbaikan elektronik dan kabel DIY.",
+    "ar": "زرادية تقشير أسلاك يدوية بنابض لإصلاح الإلكترونيات والتمديدات اليدوية."
+  },
+  "BEST Mini Diagonal Cutting Pliers (Red Handle)": {
+    "es": "Mini alicates de corte diagonal BEST (mango rojo)",
+    "pt": "Mini alicate de corte diagonal BEST (cabo vermelho)",
+    "fr": "Mini pince coupante diagonale BEST (manche rouge)",
+    "ja": "BEST ミニニッパー（赤ハンドル）",
+    "ko": "BEST 미니 니퍼 (빨간 손잡이)",
+    "id": "Tang Potong Diagonal Mini BEST (Gagang Merah)",
+    "ar": "زرادية قطع قطرية صغيرة BEST (مقبض أحمر)"
+  },
+  "Compact spring-loaded flush cutter with textured red grips for electronics repair.": {
+    "es": "Cortador al ras compacto con resorte y empuñaduras rojas texturizadas para reparación electrónica.",
+    "pt": "Cortador rente compacto com mola e empunhaduras vermelhas texturizadas para reparo eletrônico.",
+    "fr": "Pince coupante compacte à ressort avec poignées rouges texturées pour la réparation électronique.",
+    "ja": "滑りにくい赤グリップのコンパクトなスプリング式ニッパー。電子機器修理に。",
+    "ko": "질감 있는 빨간 그립의 소형 스프링식 니퍼, 전자 수리용.",
+    "id": "Pemotong rata ringkas berpegas dengan pegangan merah bertekstur untuk perbaikan elektronik.",
+    "ar": "قاطعة مسطحة صغيرة بنابض ومقابض حمراء محكمة لإصلاح الإلكترونيات."
+  },
+  "BEST BST-107F1 Mini Electronics Cutter (Blue Handle)": {
+    "es": "Mini cortador para electrónica BEST BST-107F1 (mango azul)",
+    "pt": "Mini cortador para eletrônica BEST BST-107F1 (cabo azul)",
+    "fr": "Mini pince coupante électronique BEST BST-107F1 (manche bleu)",
+    "ja": "BEST BST-107F1 ミニ精密ニッパー（青ハンドル）",
+    "ko": "BEST BST-107F1 미니 전자 니퍼 (파란 손잡이)",
+    "id": "Pemotong Elektronik Mini BEST BST-107F1 (Gagang Biru)",
+    "ar": "قاطعة إلكترونيات صغيرة BEST BST-107F1 (مقبض أزرق)"
+  },
+  "Mini wire-cutting pliers with blue handle grips for electronic repair and DIY.": {
+    "es": "Mini alicates de corte con mangos azules para reparación electrónica y DIY.",
+    "pt": "Mini alicate de corte com cabos azuis para reparo eletrônico e DIY.",
+    "fr": "Mini pince coupante à poignées bleues pour la réparation électronique et le DIY.",
+    "ja": "青いグリップのミニニッパー。電子機器修理やDIYに。",
+    "ko": "파란 손잡이 미니 니퍼, 전자 수리 및 DIY용.",
+    "id": "Tang potong kawat mini dengan gagang biru untuk perbaikan elektronik dan DIY.",
+    "ar": "زرادية قطع أسلاك صغيرة بمقابض زرقاء لإصلاح الإلكترونيات والأعمال اليدوية."
+  },
+  "BEST BST-1888 Rubber Air Dust Blower": {
+    "es": "Soplador de aire de goma BEST BST-1888",
+    "pt": "Soprador de ar de borracha BEST BST-1888",
+    "fr": "Poire soufflante en caoutchouc BEST BST-1888",
+    "ja": "BEST BST-1888 ブロアー（エアダスター）",
+    "ko": "BEST BST-1888 고무 에어 블로워",
+    "id": "Peniup Debu Karet BEST BST-1888",
+    "ar": "منفاخ غبار مطاطي BEST BST-1888"
+  },
+  "Manual squeeze air blower with metal nozzle for cleaning PCBs and parts.": {
+    "es": "Soplador manual de presión con boquilla metálica para limpiar PCB y piezas.",
+    "pt": "Soprador manual de apertar com bico metálico para limpar PCBs e peças.",
+    "fr": "Poire soufflante manuelle avec buse métallique pour nettoyer PCB et composants.",
+    "ja": "金属ノズル付き手動ブロアー。PCBや部品の清掃に。",
+    "ko": "금속 노즐이 달린 수동 에어 블로워, PCB·부품 청소용.",
+    "id": "Peniup udara manual dengan nozel logam untuk membersihkan PCB dan komponen.",
+    "ar": "منفاخ هواء يدوي بفوهة معدنية لتنظيف لوحات PCB والقطع."
+  },
+  "Stainless Steel Digital Caliper 150mm": {
+    "es": "Calibre digital de acero inoxidable 150mm",
+    "pt": "Paquímetro digital de aço inoxidável 150mm",
+    "fr": "Pied à coulisse numérique inox 150 mm",
+    "ja": "ステンレス製デジタルノギス 150mm",
+    "ko": "스테인리스 디지털 캘리퍼 150mm",
+    "id": "Jangka Sorong Digital Stainless Steel 150mm",
+    "ar": "قدمة رقمية من الفولاذ المقاوم للصدأ 150 مم"
+  },
+  "150mm stainless-steel digital caliper with LCD readout and protective case.": {
+    "es": "Calibre digital de acero inoxidable de 150 mm con pantalla LCD y estuche protector.",
+    "pt": "Paquímetro digital de aço inoxidável de 150 mm com visor LCD e estojo protetor.",
+    "fr": "Pied à coulisse numérique inox de 150 mm avec écran LCD et étui de protection.",
+    "ja": "LCD表示・保護ケース付きのステンレス製150mmデジタルノギス。",
+    "ko": "LCD 표시와 보호 케이스가 포함된 150mm 스테인리스 디지털 캘리퍼.",
+    "id": "Jangka sorong digital stainless steel 150mm dengan layar LCD dan kotak pelindung.",
+    "ar": "قدمة رقمية من الفولاذ المقاوم للصدأ 150 مم بشاشة LCD وحقيبة واقية."
+  },
+  "<span class=\"cat\">Solder Mask</span>": {
+    "es": "<span class=\"cat\">Máscara de soldadura</span>",
+    "pt": "<span class=\"cat\">Máscara de solda</span>",
+    "fr": "<span class=\"cat\">Vernis épargne</span>",
+    "ja": "<span class=\"cat\">ソルダーレジスト</span>",
+    "ko": "<span class=\"cat\">솔더 마스크</span>",
+    "id": "<span class=\"cat\">Solder Mask</span>",
+    "ar": "<span class=\"cat\">قناع اللحام</span>"
   }
 }

@@ -3,7 +3,7 @@
 into translations_tools.json. Idempotent: re-running just overwrites the same keys.
 Run:  python3 i18n/_add_tools_tr.py
 """
-import json, os
+import json, os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 P = os.path.join(HERE, "translations_tools.json")
 
@@ -255,9 +255,16 @@ ENTRIES = {
    "سلك قصدير-رصاص 60/40، Ø0.8/1.0mm، لفة 50g، قلب راتنجي 2.0%."),
 }
 
+def amp(x):
+    """Escape bare '&' the way the generated HTML does, so keys match the page."""
+    return re.sub(r'&(?![A-Za-z]+;|#\d+;)', '&amp;', x)
+
+
 with open(P, encoding="utf-8") as f:
     data = json.load(f)
-data.update(ENTRIES)
+for k, v in ENTRIES.items():
+    data.pop(k, None)  # drop any earlier unescaped key
+    data[amp(k)] = {l: amp(t) for l, t in v.items()}
 with open(P, "w", encoding="utf-8") as f:
     json.dump(data, f, ensure_ascii=False, indent=2)
 print("merged %d entries -> translations_tools.json (now %d keys)" % (len(ENTRIES), len(data)))

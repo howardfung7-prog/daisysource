@@ -130,6 +130,20 @@ def apply_table(html, table, code):
     return html
 
 
+# "N sold" badge, for any N (counts change on every store sync).
+# Same word list as tools/build_products.py.
+SOLD_WORD = {"es": "vendidos", "pt": "vendidos", "fr": "vendus", "ja": "販売",
+             "ko": "판매", "id": "terjual", "ar": "مُباع"}
+
+
+def localize_sold(html, code):
+    word = SOLD_WORD.get(code)
+    if not word:
+        return html
+    return re.sub(r'<span class="sold">([\d,]+) sold</span>',
+                  lambda m: '<span class="sold">%s %s</span>' % (m.group(1), word), html)
+
+
 def load(name):
     path = os.path.join(HERE, name)
     if not os.path.exists(path):
@@ -162,6 +176,7 @@ def main():
             # translations: shared nav chrome first, then page-specific
             html = apply_table(html, nav, code)
             html = apply_table(html, page_tbl, code)
+            html = localize_sold(html, code)
             # <html lang/dir>
             if direction == "rtl":
                 html = html.replace('<html lang="en">', f'<html lang="{code}" dir="rtl">', 1)
