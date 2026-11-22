@@ -178,8 +178,19 @@
   .foot a:hover { color: var(--amber); }
   .disclaimer { font-size: 12px; color: var(--ink-soft); margin-top: 16px; font-family: var(--mono); opacity: .8; }
   a.ph{display:block} .card h3 a{color:inherit} .card h3 a:hover{color:var(--amber-deep)}
-  .adbanner { display:block; width:100%; background:#14161a; line-height:0; }
-  .adbanner img { width:100%; height:clamp(170px,32vw,430px); object-fit:cover; object-position:center; display:block; }
+  .adbanner { position:relative; background:#14161a; line-height:0; }
+  .adbanner .slides { display:block; position:relative; width:100%; max-width:1600px; margin:0 auto; aspect-ratio:1600/609; overflow:hidden; }
+  .adbanner .slides img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; transition:opacity .7s ease; }
+  .adbanner .slides img.is-on { opacity:1; }
+  .adbanner .dots { position:absolute; left:0; right:0; bottom:12px; display:flex; justify-content:center; gap:8px; }
+  .adbanner .dots button { width:9px; height:9px; padding:0; border:0; border-radius:5px; background:rgba(255,255,255,.45); cursor:pointer; transition:width .25s, background .25s; }
+  .adbanner .dots button.is-on { width:22px; background:var(--amber); }
+  @media (max-width: 640px) {
+    .adbanner .dots { bottom:3px; gap:5px; }
+    .adbanner .dots button { width:6px; height:6px; }
+    .adbanner .dots button.is-on { width:14px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .adbanner .slides img { transition:none; } }
 </style>
 </head>
 <body>
@@ -217,10 +228,15 @@
   </div>
 </header>
 
-<!-- AD BANNER -->
-<a class="adbanner" href="#catalog" aria-label="KEK soldering supplies — browse the catalog">
-  <img src="/assets/tools/kek-hero.webp" alt="KEK soldering supplies — flux, solder paste and solder wire on an electronics repair bench">
-</a>
+<!-- AD BANNER (auto-rotates every 3 s) -->
+<div class="adbanner" id="adbanner">
+  <a class="slides" href="#catalog" aria-label="KEK soldering supplies — browse the catalog">
+    <img class="is-on" src="/assets/tools/kek-banner-1.webp" alt="KEK soldering supplies — flux, solder paste and solder wire on an electronics repair bench">
+    <img src="/assets/tools/kek-banner-2.webp" alt="KEK workshop, product range and pallets packed for dispatch">
+    <img src="/assets/tools/kek-banner-3.webp" alt="KEK paste production line — from workshop to your business">
+  </a>
+  <div class="dots"><button class="is-on" aria-label="Slide 1"></button><button aria-label="Slide 2"></button><button aria-label="Slide 3"></button></div>
+</div>
 
 <!-- HERO -->
 <section class="hero">
@@ -722,6 +738,28 @@
         empty.style.display = shown ? 'none' : 'block';
       });
     });
+  })();
+
+  // top banner carousel: 3 s per slide, pauses on hover / hidden tab
+  (function () {
+    var box = document.getElementById('adbanner');
+    if (!box) return;
+    var imgs = box.querySelectorAll('.slides img');
+    var dots = box.querySelectorAll('.dots button');
+    var cur = 0, timer = null;
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function show(n) {
+      imgs[cur].classList.remove('is-on'); dots[cur].classList.remove('is-on');
+      cur = (n + imgs.length) % imgs.length;
+      imgs[cur].classList.add('is-on'); dots[cur].classList.add('is-on');
+    }
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    function start() { stop(); if (!still) timer = setInterval(function () { show(cur + 1); }, 3000); }
+    dots.forEach(function (d, n) { d.addEventListener('click', function () { show(n); start(); }); });
+    box.addEventListener('mouseenter', stop);
+    box.addEventListener('mouseleave', start);
+    document.addEventListener('visibilitychange', function () { document.hidden ? stop() : start(); });
+    start();
   })();
 </script>
 
