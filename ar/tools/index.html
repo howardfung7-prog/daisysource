@@ -243,7 +243,7 @@
   </div>
 </header>
 
-<!-- AD BANNER (auto-rotates every 3 s) -->
+<!-- AD BANNER (auto-rotates every 2 s) -->
 <div class="adbanner" id="adbanner">
   <a class="slides" href="#catalog" aria-label="KEK soldering supplies — browse the catalog">
     <img class="is-on" src="/assets/tools/kek-banner-1.webp" alt="KEK soldering supplies — flux, solder paste and solder wire on an electronics repair bench">
@@ -755,7 +755,8 @@
     });
   })();
 
-  // top banner carousel: 3 s per slide, pauses on hover / hidden tab
+  // top banner carousel: 2 s per slide, pauses only while the tab is hidden
+  // (no hover pause: the banner sits under the nav, so the cursor often rests on it)
   (function () {
     var box = document.getElementById('adbanner');
     if (!box) return;
@@ -769,10 +770,8 @@
       imgs[cur].classList.add('is-on'); dots[cur].classList.add('is-on');
     }
     function stop() { if (timer) { clearInterval(timer); timer = null; } }
-    function start() { stop(); if (!still) timer = setInterval(function () { show(cur + 1); }, 3000); }
+    function start() { stop(); if (!still) timer = setInterval(function () { show(cur + 1); }, 2000); }
     dots.forEach(function (d, n) { d.addEventListener('click', function () { show(n); start(); }); });
-    box.addEventListener('mouseenter', stop);
-    box.addEventListener('mouseleave', start);
     document.addEventListener('visibilitychange', function () { document.hidden ? stop() : start(); });
     start();
   })();
