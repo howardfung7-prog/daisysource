@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Translations for products added in store syncs (15 on 2026-11-22, 3 on 2026-11-28).
+"""Translations for products added in store syncs (15 on 2026-11-22, 3 + 2 on 2026-11-28).
 
 English source strings are read from tools/build_products.py (by slug) and
 HTML-escaped exactly as the generator does, so keys always match the pages.
@@ -203,12 +203,34 @@ TR = {
       "LCD 표시가 있는 150mm(6인치) 스테인리스 디지털 캘리퍼로, 산업 현장과 작업장에서 외경·내경·깊이를 측정합니다. 보호 케이스가 함께 제공됩니다.",
       "Jangka sorong digital stainless steel 150 mm (6 inci) dengan layar LCD, untuk mengukur dimensi luar, dalam dan kedalaman di industri dan bengkel. Dilengkapi kotak pelindung.",
       "قدمة رقمية من الفولاذ المقاوم للصدأ 150 مم (6 بوصات) بشاشة LCD، لقياس الأبعاد الخارجية والداخلية والعمق في الاستخدام الصناعي والورش. تأتي مع حقيبة واقية.")),
+"ink-mechanic-10cc": (
+  row("Tinta de máscara de soldadura UV MECHANIC UVH900 10cc", "Tinta de máscara de solda UV MECHANIC UVH900 10cc", "Encre de vernis épargne UV MECHANIC UVH900 10cc", "MECHANIC UVH900 UV硬化ソルダーレジストインク 10cc", "MECHANIC UVH900 UV 경화 솔더 마스크 잉크 10cc", "Tinta Solder Mask UV MECHANIC UVH900 10cc", "حبر قناع لحام MECHANIC UVH900 يتصلب بالأشعة فوق البنفسجية 10cc"),
+  row("Máscara de soldadura UV para PCB, 10cc, en rojo, verde, amarillo, negro, azul o blanco.", "Máscara de solda UV para PCB, 10cc, em vermelho, verde, amarelo, preto, azul ou branco.", "Vernis épargne UV pour PCB, 10cc, en rouge, vert, jaune, noir, bleu ou blanc.", "UV硬化型PCBソルダーレジスト、10cc。赤・緑・黄・黒・青・白から選べます。", "UV 경화 PCB 솔더 마스크, 10cc, 빨강·초록·노랑·검정·파랑·흰색.", "Solder mask PCB curing UV, 10cc, warna merah, hijau, kuning, hitam, biru atau putih.", "قناع لحام PCB يتصلب بالأشعة فوق البنفسجية، 10cc، بالأحمر أو الأخضر أو الأصفر أو الأسود أو الأزرق أو الأبيض."),
+  row("Tinta de máscara de soldadura de curado UV MECHANIC UVH900 en cartucho de 10cc para la reparación localizada de la máscara de soldadura de PCB. Cura con luz UV formando una capa aislante dura sobre pistas y pads reparados. Seis colores, se venden por separado; émbolo, aguja y lámpara UV no incluidos.",
+      "Tinta de máscara de solda de cura UV MECHANIC UVH900 em cartucho de 10cc para reparo localizado da máscara de solda de PCB. Cura sob luz UV formando uma camada isolante rígida sobre trilhas e pads reparados. Seis cores, vendidas separadamente; êmbolo, agulha e lâmpada UV não incluídos.",
+      "Encre de vernis épargne à polymérisation UV MECHANIC UVH900 en cartouche de 10cc pour la réparation localisée du vernis épargne des PCB. Elle polymérise sous UV en une couche isolante dure sur les pistes et pastilles réparées. Six couleurs, vendues à l'unité ; piston, aiguille et lampe UV non inclus.",
+      "PCBのソルダーレジストを部分補修するための、10ccカートリッジ入りMECHANIC UVH900 UV硬化ソルダーレジストインク。UV光で硬化し、補修したパターンやパッドの上に硬い絶縁層を形成します。全6色・各色単品販売。プランジャー、ニードル、UVランプは付属しません。",
+      "PCB 솔더 마스크 부분 수리용 10cc 카트리지 MECHANIC UVH900 UV 경화 솔더 마스크 잉크입니다. UV 빛으로 경화되어 수리한 패턴과 패드 위에 단단한 절연층을 형성합니다. 6가지 색상, 개별 판매이며 플런저, 니들, UV 램프는 포함되지 않습니다.",
+      "Tinta solder mask curing UV MECHANIC UVH900 dalam kartrid 10cc untuk perbaikan lokal solder mask PCB. Mengeras di bawah sinar UV menjadi lapisan isolasi keras di atas jalur dan pad yang diperbaiki. Enam warna, dijual satuan; plunger, jarum dan lampu UV tidak termasuk.",
+      "حبر قناع لحام MECHANIC UVH900 يتصلب بالأشعة فوق البنفسجية في خرطوشة 10cc لإصلاح قناع اللحام موضعيًا في لوحات PCB. يتصلب تحت الأشعة فوق البنفسجية مكوّنًا طبقة عازلة صلبة فوق المسارات والوسائد المُصلحة. ستة ألوان تُباع منفردة؛ لا يشمل المكبس والإبرة ومصباح الأشعة فوق البنفسجية.")),
+"tip-refresher-bst5g": (
+  row("Reactivador de puntas de soldador BEST BST-5G", "Revitalizador de pontas de ferro de solda BEST BST-5G", "Régénérateur de pannes de fer à souder BEST BST-5G", "BEST BST-5G はんだごてチップリフレッシャー", "BEST BST-5G 인두 팁 리프레셔", "Pembersih Mata Solder BEST BST-5G", "مُجدِّد رؤوس الكاوية BEST BST-5G"),
+  row("Compuesto reactivador que elimina el óxido de las puntas de soldador, en un bote compacto.", "Composto revitalizador que remove a oxidação das pontas de ferro de solda, em pote compacto.", "Pâte régénérante qui élimine l'oxydation des pannes de fer à souder, en pot compact.", "はんだごてチップの酸化膜を除去するチップリフレッシャー。コンパクトなジャー入り。", "인두 팁의 산화막을 제거하는 팁 리프레셔 컴파운드, 소형 용기 포장.", "Senyawa pembersih yang menghilangkan oksida dari mata solder, dalam wadah ringkas.", "مركّب لتجديد رؤوس الكاوية يزيل الأكسدة، في علبة صغيرة."),
+  row("Compuesto reactivador BEST BST-5G para eliminar el óxido de las puntas de soldador y prepararlas para volver a estañarlas. Caliente la punta a 300-360 °C, sumérjala brevemente en el compuesto, límpiela con lana de latón o una esponja y vuelva a estañarla con soldadura. Se presenta en un bote compacto de unos 35 × 27 mm.",
+      "Composto revitalizador BEST BST-5G para remover a oxidação das pontas de ferro de solda e prepará-las para nova estanhagem. Aqueça a ponta a 300-360 °C, mergulhe-a rapidamente no composto, limpe-a na lã de latão ou esponja e estanhe novamente com solda. Fornecido em pote compacto de cerca de 35 × 27 mm.",
+      "Pâte régénérante BEST BST-5G pour éliminer l'oxydation des pannes de fer à souder et les préparer à un nouvel étamage. Chauffez la panne à 300-360 °C, trempez-la brièvement dans la pâte, essuyez-la sur de la laine de laiton ou une éponge, puis réétamez-la. Livrée en pot compact d'environ 35 × 27 mm.",
+      "はんだごてチップの酸化膜を除去し、再はんだメッキの準備をするBEST BST-5Gチップリフレッシャー。チップを300〜360°Cに加熱し、リフレッシャーに軽く浸してから真鍮ワイヤーやスポンジで拭き取り、はんだで再メッキします。約35×27mmのコンパクトなジャー入り。",
+      "인두 팁의 산화막을 제거하고 다시 납도금할 수 있도록 준비하는 BEST BST-5G 팁 리프레셔 컴파운드입니다. 팁을 300~360°C로 가열한 뒤 컴파운드에 잠깐 담그고, 황동 수세미나 스펀지로 닦은 다음 납으로 다시 도금하세요. 약 35 × 27 mm 소형 용기에 담겨 있습니다.",
+      "Senyawa pembersih BEST BST-5G untuk menghilangkan oksida dari mata solder dan menyiapkannya untuk dilapisi timah kembali. Panaskan mata solder hingga 300-360°C, celupkan sebentar ke senyawa, usap pada wol kuningan atau spons, lalu lapisi kembali dengan timah. Dikemas dalam wadah ringkas sekitar 35 × 27 mm.",
+      "مركّب BEST BST-5G لتجديد رؤوس الكاوية وإزالة الأكسدة عنها وتهيئتها لإعادة القصدرة. سخّن الرأس إلى 300-360 درجة مئوية، واغمسه لحظة في المركّب، ثم امسحه بصوف النحاس أو الإسفنجة وأعد قصدرته باللحام. يأتي في علبة صغيرة بمقاس 35 × 27 مم تقريبًا.")),
 }
 
 # category label shown as card chip and detail breadcrumb
 SOLDER_MASK = row("Máscara de soldadura", "Máscara de solda", "Vernis épargne", "ソルダーレジスト", "솔더 마스크", "Solder Mask", "قناع اللحام")
 
 SPEC_KEYS = {
+ "Tip temperature": row("Temperatura de la punta", "Temperatura da ponta", "Température de la panne", "チップ温度", "팁 온도", "Suhu mata solder", "درجة حرارة الرأس"),
+ "Jar size": row("Tamaño del bote", "Tamanho do pote", "Taille du pot", "ジャーサイズ", "용기 크기", "Ukuran wadah", "مقاس العلبة"),
  "Colors": row("Colores", "Cores", "Couleurs", "カラー", "색상", "Warna", "الألوان"),
  "Wire range": row("Rango de cable", "Faixa de cabo", "Section de câble", "対応線径", "적용 전선 규격", "Rentang kabel", "نطاق الأسلاك"),
  "Handle": row("Mango", "Cabo", "Manche", "ハンドル", "손잡이", "Gagang", "المقبض"),
@@ -218,6 +240,12 @@ SPEC_KEYS = {
  "Display": row("Pantalla", "Visor", "Affichage", "表示", "디스플레이", "Layar", "الشاشة"),
 }
 SPEC_VALUES = {
+ "Red / Green / Yellow / Black / Blue / White": row("Rojo / Verde / Amarillo / Negro / Azul / Blanco", "Vermelho / Verde / Amarelo / Preto / Azul / Branco", "Rouge / Vert / Jaune / Noir / Bleu / Blanc", "赤 / 緑 / 黄 / 黒 / 青 / 白", "빨강 / 초록 / 노랑 / 검정 / 파랑 / 흰색", "Merah / Hijau / Kuning / Hitam / Biru / Putih", "أحمر / أخضر / أصفر / أسود / أزرق / أبيض"),
+ "Tip refresher compound": row("Compuesto reactivador de puntas", "Composto revitalizador de pontas", "Pâte régénérante pour pannes", "チップリフレッシャー", "팁 리프레셔 컴파운드", "Senyawa pembersih mata solder", "مركّب تجديد الرؤوس"),
+ "300 - 360°C": row("300 - 360 °C", "300 - 360 °C", "300 - 360 °C", "300 - 360°C", "300 - 360°C", "300 - 360°C", "300 - 360 درجة مئوية"),
+ "Approx. 35 × 27 mm": row("Aprox. 35 × 27 mm", "Aprox. 35 × 27 mm", "Env. 35 × 27 mm", "約35 × 27 mm", "약 35 × 27 mm", "Sekitar 35 × 27 mm", "حوالي 35 × 27 مم"),
+ "1 jar": row("1 bote", "1 pote", "1 pot", "ジャー1個", "용기 1개", "1 wadah", "علبة واحدة"),
+ "Soldering iron tip maintenance": row("Mantenimiento de puntas de soldador", "Manutenção de pontas de ferro de solda", "Entretien des pannes de fer à souder", "はんだごてチップのメンテナンス", "인두 팁 관리", "Perawatan mata solder", "صيانة رؤوس الكاوية"),
  "5 syringes + 5 plungers + 10 tips": row("5 jeringas + 5 émbolos + 10 puntas", "5 seringas + 5 êmbolos + 10 pontas", "5 seringues + 5 pistons + 10 embouts", "シリンジ5本＋プランジャー5本＋チップ10個", "주사기 5개 + 플런저 5개 + 팁 10개", "5 jarum suntik + 5 plunger + 10 tip", "5 حقن + 5 مكابس + 10 أطراف"),
  "10 syringes + 10 plungers + 20 tips": row("10 jeringas + 10 émbolos + 20 puntas", "10 seringas + 10 êmbolos + 20 pontas", "10 seringues + 10 pistons + 20 embouts", "シリンジ10本＋プランジャー10本＋チップ20個", "주사기 10개 + 플런저 10개 + 팁 20개", "10 jarum suntik + 10 plunger + 20 tip", "10 حقن + 10 مكابس + 20 طرفًا"),
  "1 cartridge (one formula)": row("1 cartucho (una fórmula)", "1 cartucho (uma fórmula)", "1 cartouche (une formule)", "カートリッジ1本（1処方）", "카트리지 1개 (포뮬러 1종)", "1 kartrid (satu formula)", "خرطوشة واحدة (تركيبة واحدة)"),

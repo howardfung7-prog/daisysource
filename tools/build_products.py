@@ -220,7 +220,13 @@ PRODUCTS = [
    short="Green UV-curing PCB solder mask, 10cc bottle, for repair and protection.",
    overview="RELIFE RL-UVH901G green UV-curing solder mask ink in a 10cc bottle for PCB repair and protective coating. It restores the familiar green mask finish over repaired traces and cures quickly under UV light.",
    specs=[("Brand","RELIFE"),("Model","RL-UVH901G"),("Net content","10cc"),("Type","UV-curing solder mask"),("Colors","Green"),("Application","PCB repair & protection")]),
- # ---------------- Solder Wire & Ball ----------------
+ P(slug="ink-mechanic-10cc", ali="1005013618347368", img="tool-ink-mechanic-10cc", cat="paste", badge="Solder Mask",
+   catlabel="Solder Mask", title="MECHANIC UVH900 UV Curing Solder Mask Ink 10cc",
+   now="1.97", was="2.21", save="11", sold="New", galn=6,
+   short="UV-curing PCB solder mask, 10cc, in red, green, yellow, black, blue or white.",
+   overview="MECHANIC UVH900 UV-curing solder mask ink in a 10cc cartridge for local PCB solder-mask repair. It cures under UV light into a hard insulating layer over repaired traces and pads. Six colors, sold individually; plunger, needle and UV lamp are not included.",
+   specs=[("Brand","MECHANIC"),("Model","UVH900"),("Net content","10cc"),("Type","UV-curing solder mask"),("Colors","Red / Green / Yellow / Black / Blue / White"),("Application","PCB repair & protection")]),
+# ---------------- Solder Wire & Ball ----------------
  P(slug="solderwire-300cm", ali="1005005768669573", img="tool-08-solderwire-300cm", cat="wire", badge="Solder Wire",
    catlabel="Solder Wire", title="Multi-Function Solder Wire 300cm Ø1.0mm",
    now="2.99", was="4.15", save="28", sold="37 sold", galn=6,
@@ -330,6 +336,12 @@ PRODUCTS = [
    short="150mm stainless-steel digital caliper with LCD readout and protective case.",
    overview="A 150 mm (6-inch) stainless-steel digital caliper with an LCD readout, for measuring outside, inside and depth dimensions in industrial and workshop use. Supplied with a protective case.",
    specs=[("Range","0 - 150 mm (6 in)"),("Material","Stainless steel"),("Display","LCD digital"),("Package","Caliper + case"),("Use","Workshop measurement")]),
+ P(slug="tip-refresher-bst5g", ali="1005013683946720", img="tool-tip-refresher-bst5g", cat="tool", badge="Tool",
+   catlabel="Tool", title="BEST BST-5G Soldering Iron Tip Refresher",
+   now="2.77", was="", save="", sold="New", galn=6,
+   short="Tip refresher compound that removes oxide from soldering iron tips, in a compact jar.",
+   overview="BEST BST-5G tip refresher compound for removing oxide from soldering iron tips and preparing them for re-tinning. Heat the tip to 300-360°C, dip it briefly into the compound, wipe it on brass wool or a sponge, then re-tin with solder. Supplied in a compact jar of about 35 × 27 mm.",
+   specs=[("Brand","BEST"),("Model","BST-5G"),("Type","Tip refresher compound"),("Tip temperature","300 - 360°C"),("Jar size","Approx. 35 × 27 mm"),("Package","1 jar"),("Use","Soldering iron tip maintenance")]),
 ]
 
 PAGE = r"""<!DOCTYPE html>
@@ -559,6 +571,7 @@ def gen():
         page = PAGE
         for k, v in repl.items():
             page = page.replace(k, v)
+        page = page.replace('<span class="was">$</span><span class="save">-%</span>', "")  # no list price -> show current price only
         page_en = page.replace(
             '<link rel="canonical" href="%s/tools/p/%s/">' % (BASE, slug),
             head_block(slug, "en"), 1)
@@ -586,7 +599,7 @@ def gen():
 def _card(p):
     q = urllib.parse.quote(p["title"])
     sold = ('<span class="sold">%s</span>' % esc(p["sold"])) if "sold" in p["sold"] else ""
-    return (
+    return ((
         '      <article class="card" data-cat="%s">\n'
         '        <a class="ph" href="/tools/p/%s/" aria-label="View details"><span class="cat">%s</span>%s<img src="/assets/tools/%s.webp" alt="%s" loading="lazy"></a>\n'
         '        <div class="body">\n'
@@ -598,7 +611,7 @@ def _card(p):
         '      </article>\n'
     ) % (p["cat"], p["slug"], esc(p["badge"]), sold, p["img"], esc(p["title"]),
          p["slug"], esc(p["title"]), esc(p["short"]), p["now"], p["was"], p["save"],
-         WA, q, EMAIL, q)
+         WA, q, EMAIL, q)).replace('<span class="was">$</span><span class="save">-%</span>', "")
 
 
 def build_grid():

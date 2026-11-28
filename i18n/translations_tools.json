@@ -1357,5 +1357,41 @@
     "ko": "NC-559-ASM, NC-558-ASM, RMA-223-TPF, JP808-RA 중 선택하는 100g 플럭스 용기.",
     "id": "Toples fluks 100g dalam formula NC-559-ASM, NC-558-ASM, RMA-223-TPF atau JP808-RA.",
     "ar": "علبة معجون 100g بتركيبة NC-559-ASM أو NC-558-ASM أو RMA-223-TPF أو JP808-RA."
+  },
+  "MECHANIC UVH900 UV Curing Solder Mask Ink 10cc": {
+    "es": "Tinta de máscara de soldadura UV MECHANIC UVH900 10cc",
+    "pt": "Tinta de máscara de solda UV MECHANIC UVH900 10cc",
+    "fr": "Encre de vernis épargne UV MECHANIC UVH900 10cc",
+    "ja": "MECHANIC UVH900 UV硬化ソルダーレジストインク 10cc",
+    "ko": "MECHANIC UVH900 UV 경화 솔더 마스크 잉크 10cc",
+    "id": "Tinta Solder Mask UV MECHANIC UVH900 10cc",
+    "ar": "حبر قناع لحام MECHANIC UVH900 يتصلب بالأشعة فوق البنفسجية 10cc"
+  },
+  "UV-curing PCB solder mask, 10cc, in red, green, yellow, black, blue or white.": {
+    "es": "Máscara de soldadura UV para PCB, 10cc, en rojo, verde, amarillo, negro, azul o blanco.",
+    "pt": "Máscara de solda UV para PCB, 10cc, em vermelho, verde, amarelo, preto, azul ou branco.",
+    "fr": "Vernis épargne UV pour PCB, 10cc, en rouge, vert, jaune, noir, bleu ou blanc.",
+    "ja": "UV硬化型PCBソルダーレジスト、10cc。赤・緑・黄・黒・青・白から選べます。",
+    "ko": "UV 경화 PCB 솔더 마스크, 10cc, 빨강·초록·노랑·검정·파랑·흰색.",
+    "id": "Solder mask PCB curing UV, 10cc, warna merah, hijau, kuning, hitam, biru atau putih.",
+    "ar": "قناع لحام PCB يتصلب بالأشعة فوق البنفسجية، 10cc، بالأحمر أو الأخضر أو الأصفر أو الأسود أو الأزرق أو الأبيض."
+  },
+  "BEST BST-5G Soldering Iron Tip Refresher": {
+    "es": "Reactivador de puntas de soldador BEST BST-5G",
+    "pt": "Revitalizador de pontas de ferro de solda BEST BST-5G",
+    "fr": "Régénérateur de pannes de fer à souder BEST BST-5G",
+    "ja": "BEST BST-5G はんだごてチップリフレッシャー",
+    "ko": "BEST BST-5G 인두 팁 리프레셔",
+    "id": "Pembersih Mata Solder BEST BST-5G",
+    "ar": "مُجدِّد رؤوس الكاوية BEST BST-5G"
+  },
+  "Tip refresher compound that removes oxide from soldering iron tips, in a compact jar.": {
+    "es": "Compuesto reactivador que elimina el óxido de las puntas de soldador, en un bote compacto.",
+    "pt": "Composto revitalizador que remove a oxidação das pontas de ferro de solda, em pote compacto.",
+    "fr": "Pâte régénérante qui élimine l&#x27;oxydation des pannes de fer à souder, en pot compact.",
+    "ja": "はんだごてチップの酸化膜を除去するチップリフレッシャー。コンパクトなジャー入り。",
+    "ko": "인두 팁의 산화막을 제거하는 팁 리프레셔 컴파운드, 소형 용기 포장.",
+    "id": "Senyawa pembersih yang menghilangkan oksida dari mata solder, dalam wadah ringkas.",
+    "ar": "مركّب لتجديد رؤوس الكاوية يزيل الأكسدة، في علبة صغيرة."
   }
 }
