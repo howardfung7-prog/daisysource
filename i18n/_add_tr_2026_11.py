@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Translations for the 15 products added in the 2026-11-22 store sync.
+"""Translations for products added in store syncs (15 on 2026-11-22, 3 on 2026-11-28).
 
 English source strings are read from tools/build_products.py (by slug) and
 HTML-escaped exactly as the generator does, so keys always match the pages.
@@ -23,6 +23,36 @@ BY = {p["slug"]: p for p in bp.PRODUCTS}
 
 # slug -> (title, short, overview), each a 7-language row
 TR = {
+ "kek-nc559-5pcs": (
+  row("Pasta de flux KEK NC-559-ASM 5 x 10cc, pack mayorista", "Pasta de fluxo KEK NC-559-ASM 5 x 10cc, pacote atacado", "Pâte de flux KEK NC-559-ASM 5 x 10cc, pack de gros", "KEK NC-559-ASM フラックスペースト 5 x 10cc 業務用パック", "KEK NC-559-ASM 플럭스 페이스트 5 x 10cc 도매 팩", "Pasta Fluks KEK NC-559-ASM 5 x 10cc Paket Grosir", "معجون لحام KEK NC-559-ASM 5 x 10cc عبوة جملة"),
+  row("Cinco jeringas NC-559-ASM de 10cc con 5 émbolos y 10 puntas dosificadoras.", "Cinco seringas NC-559-ASM de 10cc com 5 êmbolos e 10 pontas dosadoras.", "Cinq seringues NC-559-ASM de 10cc avec 5 pistons et 10 embouts de dosage.", "10ccのNC-559-ASMシリンジ5本、プランジャー5本とディスペンスチップ10個付き。", "10cc NC-559-ASM 주사기 5개, 플런저 5개와 디스펜싱 팁 10개 포함.", "Lima jarum suntik NC-559-ASM 10cc dengan 5 plunger dan 10 tip dispensing.", "خمس حقن NC-559-ASM سعة 10cc مع 5 مكابس و10 أطراف توزيع."),
+  row("Pack mayorista directo de fábrica con cinco jeringas de pasta de flux KEK NC-559-ASM (10cc cada una), con cinco émbolos y diez puntas dosificadoras, para reballing de BGA y retrabajo de PCB y SMD. Ideal para talleres que usan flux a diario.",
+      "Pacote atacado direto da fábrica com cinco seringas de pasta de fluxo KEK NC-559-ASM (10cc cada), com cinco êmbolos e dez pontas dosadoras, para reballing de BGA e retrabalho de PCB e SMD. Ideal para oficinas que usam fluxo todos os dias.",
+      "Pack de gros direct usine de cinq seringues de pâte de flux KEK NC-559-ASM (10cc chacune), livré avec cinq pistons et dix embouts de dosage, pour le rebillage BGA et la reprise PCB et SMD. Adapté aux ateliers qui utilisent du flux au quotidien.",
+      "KEK NC-559-ASMフラックスペーストのシリンジ5本（各10cc）に、プランジャー5本とディスペンスチップ10個が付いた工場直送の業務用パック。BGAリボールやPCB・SMDのやり直しに。毎日フラックスを使う修理店に最適です。",
+      "KEK NC-559-ASM 플럭스 페이스트 주사기 5개(각 10cc)에 플런저 5개와 디스펜싱 팁 10개가 포함된 공장 직송 도매 팩으로, BGA 리볼링과 PCB·SMD 리워크에 사용합니다. 매일 플럭스를 쓰는 수리점에 적합합니다.",
+      "Paket grosir langsung dari pabrik berisi lima jarum suntik pasta fluks KEK NC-559-ASM (masing-masing 10cc), dilengkapi lima plunger dan sepuluh tip dispensing, untuk reballing BGA serta rework PCB dan SMD. Cocok untuk bengkel reparasi yang memakai fluks setiap hari.",
+      "عبوة جملة مباشرة من المصنع تضم خمس حقن من معجون لحام KEK NC-559-ASM (10cc لكل منها) مع خمسة مكابس وعشرة أطراف توزيع، لإعادة تكوير BGA وإعادة عمل PCB وSMD. مناسبة لورش الإصلاح التي تستخدم المعجون يوميًا.")),
+ "kek-nc559-10pcs": (
+  row("Pasta de flux KEK NC-559-ASM 10 x 10cc, pack mayorista", "Pasta de fluxo KEK NC-559-ASM 10 x 10cc, pacote atacado", "Pâte de flux KEK NC-559-ASM 10 x 10cc, pack de gros", "KEK NC-559-ASM フラックスペースト 10 x 10cc 業務用パック", "KEK NC-559-ASM 플럭스 페이스트 10 x 10cc 도매 팩", "Pasta Fluks KEK NC-559-ASM 10 x 10cc Paket Grosir", "معجون لحام KEK NC-559-ASM 10 x 10cc عبوة جملة"),
+  row("Diez jeringas NC-559-ASM de 10cc con 10 émbolos y 20 puntas dosificadoras.", "Dez seringas NC-559-ASM de 10cc com 10 êmbolos e 20 pontas dosadoras.", "Dix seringues NC-559-ASM de 10cc avec 10 pistons et 20 embouts de dosage.", "10ccのNC-559-ASMシリンジ10本、プランジャー10本とディスペンスチップ20個付き。", "10cc NC-559-ASM 주사기 10개, 플런저 10개와 디스펜싱 팁 20개 포함.", "Sepuluh jarum suntik NC-559-ASM 10cc dengan 10 plunger dan 20 tip dispensing.", "عشر حقن NC-559-ASM سعة 10cc مع 10 مكابس و20 طرف توزيع."),
+  row("Pack mayorista directo de fábrica con diez jeringas de pasta de flux KEK NC-559-ASM (10cc cada una), con diez émbolos y veinte puntas dosificadoras, para reballing de BGA y retrabajo de PCB y SMD. El mejor precio por unidad para talleres con mucho trabajo y revendedores.",
+      "Pacote atacado direto da fábrica com dez seringas de pasta de fluxo KEK NC-559-ASM (10cc cada), com dez êmbolos e vinte pontas dosadoras, para reballing de BGA e retrabalho de PCB e SMD. O melhor preço por unidade para oficinas movimentadas e revendedores.",
+      "Pack de gros direct usine de dix seringues de pâte de flux KEK NC-559-ASM (10cc chacune), livré avec dix pistons et vingt embouts de dosage, pour le rebillage BGA et la reprise PCB et SMD. Le meilleur prix unitaire pour les ateliers chargés et les revendeurs.",
+      "KEK NC-559-ASMフラックスペーストのシリンジ10本（各10cc）に、プランジャー10本とディスペンスチップ20個が付いた工場直送の業務用パック。BGAリボールやPCB・SMDのやり直しに。作業量の多い修理店や販売店にとって最も割安な単価です。",
+      "KEK NC-559-ASM 플럭스 페이스트 주사기 10개(각 10cc)에 플런저 10개와 디스펜싱 팁 20개가 포함된 공장 직송 도매 팩으로, BGA 리볼링과 PCB·SMD 리워크에 사용합니다. 작업량이 많은 수리점과 리셀러에게 가장 경제적인 단가입니다.",
+      "Paket grosir langsung dari pabrik berisi sepuluh jarum suntik pasta fluks KEK NC-559-ASM (masing-masing 10cc), dilengkapi sepuluh plunger dan dua puluh tip dispensing, untuk reballing BGA serta rework PCB dan SMD. Harga per unit terbaik untuk bengkel sibuk dan reseller.",
+      "عبوة جملة مباشرة من المصنع تضم عشر حقن من معجون لحام KEK NC-559-ASM (10cc لكل منها) مع عشرة مكابس وعشرين طرف توزيع، لإعادة تكوير BGA وإعادة عمل PCB وSMD. أفضل سعر للوحدة لورش الإصلاح المزدحمة والموزعين.")),
+ "kek-flux-100g-jar": (
+  row("Bote de pasta de flux de soldadura 100g (NC-559 / NC-558 / RMA-223 / JP808)", "Pote de pasta de fluxo de solda 100g (NC-559 / NC-558 / RMA-223 / JP808)", "Pot de pâte de flux à souder 100 g (NC-559 / NC-558 / RMA-223 / JP808)", "フラックスペースト 100gジャー（NC-559 / NC-558 / RMA-223 / JP808）", "플럭스 페이스트 100g 용기 (NC-559 / NC-558 / RMA-223 / JP808)", "Toples Pasta Fluks Solder 100g (NC-559 / NC-558 / RMA-223 / JP808)", "علبة معجون لحام 100g (NC-559 / NC-558 / RMA-223 / JP808)"),
+  row("Bote de flux de 100 g en fórmula NC-559-ASM, NC-558-ASM, RMA-223-TPF o JP808-RA.", "Pote de fluxo de 100 g na fórmula NC-559-ASM, NC-558-ASM, RMA-223-TPF ou JP808-RA.", "Pot de flux de 100 g en formule NC-559-ASM, NC-558-ASM, RMA-223-TPF ou JP808-RA.", "NC-559-ASM・NC-558-ASM・RMA-223-TPF・JP808-RAから選べる100gフラックスジャー。", "NC-559-ASM, NC-558-ASM, RMA-223-TPF, JP808-RA 중 선택하는 100g 플럭스 용기.", "Toples fluks 100g dalam formula NC-559-ASM, NC-558-ASM, RMA-223-TPF atau JP808-RA.", "علبة معجون 100g بتركيبة NC-559-ASM أو NC-558-ASM أو RMA-223-TPF أو JP808-RA."),
+  row("Bote de 100 g de pasta de flux de soldadura disponible en cuatro fórmulas (NC-559-ASM, NC-558-ASM, RMA-223-TPF(VU) y JP808-RA) para reparación y retrabajo electrónico de BGA, PCB y SMD. El bote a granel conviene a bancos con mucho trabajo y al retrabajo en producción.",
+      "Pote de 100 g de pasta de fluxo de solda disponível em quatro fórmulas (NC-559-ASM, NC-558-ASM, RMA-223-TPF(VU) e JP808-RA) para reparo e retrabalho eletrônico de BGA, PCB e SMD. O pote a granel é ideal para bancadas movimentadas e retrabalho de produção.",
+      "Pot de 100 g de pâte de flux à souder proposé en quatre formules (NC-559-ASM, NC-558-ASM, RMA-223-TPF(VU) et JP808-RA) pour la réparation et la reprise électronique BGA, PCB et SMD. Le pot en vrac convient aux ateliers chargés et à la reprise en production.",
+      "NC-559-ASM・NC-558-ASM・RMA-223-TPF(VU)・JP808-RAの4処方から選べる100gジャー入りフラックスペースト。BGA・PCB・SMDの電子機器修理ややり直しに。大容量ジャーで、作業量の多い現場や量産時のやり直しに向いています。",
+      "NC-559-ASM, NC-558-ASM, RMA-223-TPF(VU), JP808-RA 네 가지 포뮬러로 제공되는 100g 용기 플럭스 페이스트로, BGA·PCB·SMD 전자 수리와 리워크에 사용합니다. 대용량 용기라 작업량이 많은 현장과 생산 리워크에 적합합니다.",
+      "Toples 100g pasta fluks solder yang tersedia dalam empat formula (NC-559-ASM, NC-558-ASM, RMA-223-TPF(VU) dan JP808-RA) untuk perbaikan dan rework elektronik BGA, PCB, dan SMD. Toples besar cocok untuk meja kerja yang sibuk dan rework produksi.",
+      "علبة 100g من معجون اللحام متوفرة بأربع تركيبات (NC-559-ASM وNC-558-ASM وRMA-223-TPF(VU) وJP808-RA) لإصلاح وإعادة عمل إلكترونيات BGA وPCB وSMD. العلبة الكبيرة مناسبة لطاولات العمل المزدحمة وإعادة العمل في الإنتاج.")),
  "kek-flux-10ml": (
   row("Pasta de flux de soldadura KEK 10mL (multifórmula)", "Pasta de fluxo de solda KEK 10mL (multifórmula)", "Pâte de flux à souder KEK 10 ml (multi-formule)", "KEK 10mL フラックスペースト（マルチ処方）", "KEK 10mL 플럭스 페이스트 (멀티 포뮬러)", "Pasta Fluks Solder KEK 10mL (Multi-Formula)", "معجون لحام KEK 10mL (متعدد التركيبات)"),
   row("Flux KEK de 10 ml en fórmula NC-559, NC-558, RMA-223 o NC-218 para retrabajo de BGA y PCB.", "Fluxo KEK de 10 ml na fórmula NC-559, NC-558, RMA-223 ou NC-218 para retrabalho de BGA e PCB.", "Flux KEK de 10 ml en formule NC-559, NC-558, RMA-223 ou NC-218 pour la reprise BGA et PCB.", "NC-559・NC-558・RMA-223・NC-218から選べる10mlのKEKフラックス。BGA・PCBのやり直しに。", "NC-559, NC-558, RMA-223, NC-218 중 선택하는 10mL KEK 플럭스, BGA·PCB 리워크용.", "Fluks KEK 10mL dalam formula NC-559, NC-558, RMA-223 atau NC-218 untuk rework BGA dan PCB.", "معجون KEK سعة 10 مل بتركيبة NC-559 أو NC-558 أو RMA-223 أو NC-218 لإعادة عمل BGA وPCB."),
@@ -188,6 +218,8 @@ SPEC_KEYS = {
  "Display": row("Pantalla", "Visor", "Affichage", "表示", "디스플레이", "Layar", "الشاشة"),
 }
 SPEC_VALUES = {
+ "5 syringes + 5 plungers + 10 tips": row("5 jeringas + 5 émbolos + 10 puntas", "5 seringas + 5 êmbolos + 10 pontas", "5 seringues + 5 pistons + 10 embouts", "シリンジ5本＋プランジャー5本＋チップ10個", "주사기 5개 + 플런저 5개 + 팁 10개", "5 jarum suntik + 5 plunger + 10 tip", "5 حقن + 5 مكابس + 10 أطراف"),
+ "10 syringes + 10 plungers + 20 tips": row("10 jeringas + 10 émbolos + 20 puntas", "10 seringas + 10 êmbolos + 20 pontas", "10 seringues + 10 pistons + 20 embouts", "シリンジ10本＋プランジャー10本＋チップ20個", "주사기 10개 + 플런저 10개 + 팁 20개", "10 jarum suntik + 10 plunger + 20 tip", "10 حقن + 10 مكابس + 20 طرفًا"),
  "1 cartridge (one formula)": row("1 cartucho (una fórmula)", "1 cartucho (uma fórmula)", "1 cartouche (une formule)", "カートリッジ1本（1処方）", "카트리지 1개 (포뮬러 1종)", "1 kartrid (satu formula)", "خرطوشة واحدة (تركيبة واحدة)"),
  "2 cartridges + 1 plunger + 2 tips": row("2 cartuchos + 1 émbolo + 2 puntas", "2 cartuchos + 1 êmbolo + 2 pontas", "2 cartouches + 1 piston + 2 embouts", "カートリッジ2本＋プランジャー1本＋チップ2個", "카트리지 2개 + 플런저 1개 + 팁 2개", "2 kartrid + 1 plunger + 2 tip", "خرطوشتان + مكبس + طرفان"),
  "-400/+635 mesh": row("malla -400/+635", "malha -400/+635", "maille -400/+635", "-400/+635メッシュ", "-400/+635 메시", "mesh -400/+635", "شبكة -400/+635"),

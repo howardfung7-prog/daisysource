@@ -1303,5 +1303,59 @@
     "ko": "<span class=\"cat\">솔더 마스크</span>",
     "id": "<span class=\"cat\">Solder Mask</span>",
     "ar": "<span class=\"cat\">قناع اللحام</span>"
+  },
+  "KEK NC-559-ASM Flux Paste 5 x 10cc Wholesale Pack": {
+    "es": "Pasta de flux KEK NC-559-ASM 5 x 10cc, pack mayorista",
+    "pt": "Pasta de fluxo KEK NC-559-ASM 5 x 10cc, pacote atacado",
+    "fr": "Pâte de flux KEK NC-559-ASM 5 x 10cc, pack de gros",
+    "ja": "KEK NC-559-ASM フラックスペースト 5 x 10cc 業務用パック",
+    "ko": "KEK NC-559-ASM 플럭스 페이스트 5 x 10cc 도매 팩",
+    "id": "Pasta Fluks KEK NC-559-ASM 5 x 10cc Paket Grosir",
+    "ar": "معجون لحام KEK NC-559-ASM 5 x 10cc عبوة جملة"
+  },
+  "Five 10cc NC-559-ASM syringes with 5 plungers and 10 dispensing tips.": {
+    "es": "Cinco jeringas NC-559-ASM de 10cc con 5 émbolos y 10 puntas dosificadoras.",
+    "pt": "Cinco seringas NC-559-ASM de 10cc com 5 êmbolos e 10 pontas dosadoras.",
+    "fr": "Cinq seringues NC-559-ASM de 10cc avec 5 pistons et 10 embouts de dosage.",
+    "ja": "10ccのNC-559-ASMシリンジ5本、プランジャー5本とディスペンスチップ10個付き。",
+    "ko": "10cc NC-559-ASM 주사기 5개, 플런저 5개와 디스펜싱 팁 10개 포함.",
+    "id": "Lima jarum suntik NC-559-ASM 10cc dengan 5 plunger dan 10 tip dispensing.",
+    "ar": "خمس حقن NC-559-ASM سعة 10cc مع 5 مكابس و10 أطراف توزيع."
+  },
+  "KEK NC-559-ASM Flux Paste 10 x 10cc Wholesale Pack": {
+    "es": "Pasta de flux KEK NC-559-ASM 10 x 10cc, pack mayorista",
+    "pt": "Pasta de fluxo KEK NC-559-ASM 10 x 10cc, pacote atacado",
+    "fr": "Pâte de flux KEK NC-559-ASM 10 x 10cc, pack de gros",
+    "ja": "KEK NC-559-ASM フラックスペースト 10 x 10cc 業務用パック",
+    "ko": "KEK NC-559-ASM 플럭스 페이스트 10 x 10cc 도매 팩",
+    "id": "Pasta Fluks KEK NC-559-ASM 10 x 10cc Paket Grosir",
+    "ar": "معجون لحام KEK NC-559-ASM 10 x 10cc عبوة جملة"
+  },
+  "Ten 10cc NC-559-ASM syringes with 10 plungers and 20 dispensing tips.": {
+    "es": "Diez jeringas NC-559-ASM de 10cc con 10 émbolos y 20 puntas dosificadoras.",
+    "pt": "Dez seringas NC-559-ASM de 10cc com 10 êmbolos e 20 pontas dosadoras.",
+    "fr": "Dix seringues NC-559-ASM de 10cc avec 10 pistons et 20 embouts de dosage.",
+    "ja": "10ccのNC-559-ASMシリンジ10本、プランジャー10本とディスペンスチップ20個付き。",
+    "ko": "10cc NC-559-ASM 주사기 10개, 플런저 10개와 디스펜싱 팁 20개 포함.",
+    "id": "Sepuluh jarum suntik NC-559-ASM 10cc dengan 10 plunger dan 20 tip dispensing.",
+    "ar": "عشر حقن NC-559-ASM سعة 10cc مع 10 مكابس و20 طرف توزيع."
+  },
+  "100g Soldering Flux Paste Jar (NC-559 / NC-558 / RMA-223 / JP808)": {
+    "es": "Bote de pasta de flux de soldadura 100g (NC-559 / NC-558 / RMA-223 / JP808)",
+    "pt": "Pote de pasta de fluxo de solda 100g (NC-559 / NC-558 / RMA-223 / JP808)",
+    "fr": "Pot de pâte de flux à souder 100 g (NC-559 / NC-558 / RMA-223 / JP808)",
+    "ja": "フラックスペースト 100gジャー（NC-559 / NC-558 / RMA-223 / JP808）",
+    "ko": "플럭스 페이스트 100g 용기 (NC-559 / NC-558 / RMA-223 / JP808)",
+    "id": "Toples Pasta Fluks Solder 100g (NC-559 / NC-558 / RMA-223 / JP808)",
+    "ar": "علبة معجون لحام 100g (NC-559 / NC-558 / RMA-223 / JP808)"
+  },
+  "100g flux jar in NC-559-ASM, NC-558-ASM, RMA-223-TPF or JP808-RA formula.": {
+    "es": "Bote de flux de 100 g en fórmula NC-559-ASM, NC-558-ASM, RMA-223-TPF o JP808-RA.",
+    "pt": "Pote de fluxo de 100 g na fórmula NC-559-ASM, NC-558-ASM, RMA-223-TPF ou JP808-RA.",
+    "fr": "Pot de flux de 100 g en formule NC-559-ASM, NC-558-ASM, RMA-223-TPF ou JP808-RA.",
+    "ja": "NC-559-ASM・NC-558-ASM・RMA-223-TPF・JP808-RAから選べる100gフラックスジャー。",
+    "ko": "NC-559-ASM, NC-558-ASM, RMA-223-TPF, JP808-RA 중 선택하는 100g 플럭스 용기.",
+    "id": "Toples fluks 100g dalam formula NC-559-ASM, NC-558-ASM, RMA-223-TPF atau JP808-RA.",
+    "ar": "علبة معجون 100g بتركيبة NC-559-ASM أو NC-558-ASM أو RMA-223-TPF أو JP808-RA."
   }
 }

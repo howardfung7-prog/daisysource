@@ -1,8 +1,17 @@
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /logo.html
+Disallow: /i18n/
+Disallow: /p/
+Disallow: /tools/build_products.py
+Disallow: /tools/sync_store.py
+
 User-agent: *
 Allow: /
 Disallow: /logo.html
 Disallow: /i18n/
 Disallow: /p/
 Disallow: /tools/build_products.py
+Disallow: /tools/sync_store.py
 
 Sitemap: https://daisysource.vip/sitemap.xml
