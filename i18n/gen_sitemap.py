@@ -34,6 +34,7 @@ def product_subs():
 # (sub-path, priority)
 PAGES = [("", "1.0"), ("lashes/", "0.8"), ("tools/", "0.8")]
 PAGES += [(s, "0.6") for s in product_subs()]
+EN_ONLY = ["privacy/"]
 
 
 def url_block(code, sub, priority):
@@ -61,12 +62,17 @@ def main():
     for sub, pr in PAGES:
         for code in LANGS:
             out.append(url_block(code, sub, pr))
+    # English-only pages (no translations, so no hreflang alternates)
+    for sub in EN_ONLY:
+        out.append(f"  <url>\n    <loc>{url_for('en', sub)}</loc>\n"
+                   f"    <lastmod>{TODAY}</lastmod>\n    <changefreq>yearly</changefreq>\n"
+                   f"    <priority>0.3</priority>\n  </url>")
     out.append("</urlset>")
     out.append("")
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write("\n".join(out))
     print(f"wrote sitemap.xml: {len(PAGES)} page types x {len(LANGS)} langs = "
-          f"{len(PAGES) * len(LANGS)} urls")
+          f"{len(PAGES) * len(LANGS)} urls + {len(EN_ONLY)} English-only")
 
 
 if __name__ == "__main__":

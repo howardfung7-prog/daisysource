@@ -43,5 +43,14 @@
     "ko": "← 전체 부문",
     "id": "← Semua divisi",
     "ar": "→ جميع الأقسام"
+  },
+  "<a href=\"/privacy/\">Privacy Policy</a>": {
+    "es": "<a href=\"/privacy/\">Política de privacidad</a>",
+    "pt": "<a href=\"/privacy/\">Política de privacidade</a>",
+    "fr": "<a href=\"/privacy/\">Politique de confidentialité</a>",
+    "ja": "<a href=\"/privacy/\">プライバシーポリシー</a>",
+    "ko": "<a href=\"/privacy/\">개인정보 처리방침</a>",
+    "id": "<a href=\"/privacy/\">Kebijakan Privasi</a>",
+    "ar": "<a href=\"/privacy/\">سياسة الخصوصية</a>"
   }
 }
