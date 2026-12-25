@@ -1393,5 +1393,329 @@
     "ko": "인두 팁의 산화막을 제거하는 팁 리프레셔 컴파운드, 소형 용기 포장.",
     "id": "Senyawa pembersih yang menghilangkan oksida dari mata solder, dalam wadah ringkas.",
     "ar": "مركّب لتجديد رؤوس الكاوية يزيل الأكسدة، في علبة صغيرة."
+  },
+  "Sn99.3Cu0.7 Lead-Free Solder Wire 50g": {
+    "es": "Hilo de soldadura sin plomo Sn99.3Cu0.7 50g",
+    "pt": "Fio de solda sem chumbo Sn99.3Cu0.7 50g",
+    "fr": "Fil à souder sans plomb Sn99.3Cu0.7 50g",
+    "ja": "Sn99.3Cu0.7 鉛フリーはんだ線 50g",
+    "ko": "Sn99.3Cu0.7 무연 솔더 와이어 50g",
+    "id": "Kawat Solder Bebas Timbal Sn99.3Cu0.7 50g",
+    "ar": "سلك لحام خالٍ من الرصاص Sn99.3Cu0.7 وزن 50 غ"
+  },
+  "Lead-free Sn99.3Cu0.7 solder wire, 50g reel, in 0.6, 0.8, 1.0 or 2.0 mm.": {
+    "es": "Hilo sin plomo Sn99.3Cu0.7, carrete de 50 g, en 0,6, 0,8, 1,0 o 2,0 mm.",
+    "pt": "Fio sem chumbo Sn99.3Cu0.7, carretel de 50 g, em 0,6, 0,8, 1,0 ou 2,0 mm.",
+    "fr": "Fil sans plomb Sn99.3Cu0.7, bobine de 50 g, en 0,6, 0,8, 1,0 ou 2,0 mm.",
+    "ja": "鉛フリーSn99.3Cu0.7はんだ線、50gリール。0.6・0.8・1.0・2.0mmから選択。",
+    "ko": "무연 Sn99.3Cu0.7 솔더 와이어, 50g 릴, 0.6·0.8·1.0·2.0 mm.",
+    "id": "Kawat solder bebas timbal Sn99.3Cu0.7, gulungan 50g, 0,6, 0,8, 1,0 atau 2,0 mm.",
+    "ar": "سلك لحام خالٍ من الرصاص Sn99.3Cu0.7، بكرة 50 غ، بقطر 0.6 أو 0.8 أو 1.0 أو 2.0 مم."
+  },
+  "KEK 60/40 Solder Wire 100g": {
+    "es": "Hilo de soldadura KEK 60/40 100g",
+    "pt": "Fio de solda KEK 60/40 100g",
+    "fr": "Fil à souder KEK 60/40 100g",
+    "ja": "KEK 60/40 はんだ線 100g",
+    "ko": "KEK 60/40 솔더 와이어 100g",
+    "id": "Kawat Solder KEK 60/40 100g",
+    "ar": "سلك لحام KEK 60/40 وزن 100 غ"
+  },
+  "60/40 tin-lead wire, Ø0.8/1.0/1.2mm, 100g roll, 2.0% flux core.": {
+    "es": "Hilo estaño-plomo 60/40, Ø0,8/1,0/1,2 mm, rollo de 100 g, 2,0 % de flux.",
+    "pt": "Fio estanho-chumbo 60/40, Ø0,8/1,0/1,2 mm, rolo de 100 g, 2,0% de fluxo.",
+    "fr": "Fil étain-plomb 60/40, Ø0,8/1,0/1,2 mm, rouleau de 100 g, 2,0 % de flux.",
+    "ja": "60/40錫鉛はんだ線、Ø0.8/1.0/1.2mm、100g巻き、フラックス2.0%入り。",
+    "ko": "60/40 주석-납 와이어, Ø0.8/1.0/1.2mm, 100g 롤, 플럭스 2.0%.",
+    "id": "Kawat timah-timbal 60/40, Ø0,8/1,0/1,2mm, gulungan 100g, inti fluks 2,0%.",
+    "ar": "سلك قصدير ورصاص 60/40، قطر 0.8/1.0/1.2 مم، لفة 100 غ، بقلب فلكس 2.0%."
+  },
+  "CJ-126 30W Soldering Iron Kit (EU Plug)": {
+    "es": "Kit de soldador CJ-126 30W (enchufe UE)",
+    "pt": "Kit de ferro de solda CJ-126 30W (plugue UE)",
+    "fr": "Kit fer à souder CJ-126 30W (prise UE)",
+    "ja": "CJ-126 30W はんだごてキット（EUプラグ）",
+    "ko": "CJ-126 30W 인두 키트 (EU 플러그)",
+    "id": "Kit Solder CJ-126 30W (Colokan EU)",
+    "ar": "طقم كاوية لحام CJ-126 بقدرة 30 واط (قابس أوروبي)"
+  },
+  "30W, 220-240V soldering iron with five spare tips and a metal rest.": {
+    "es": "Soldador de 30 W, 220-240 V, con cinco puntas de repuesto y soporte metálico.",
+    "pt": "Ferro de solda de 30 W, 220-240 V, com cinco pontas extras e apoio metálico.",
+    "fr": "Fer à souder 30 W, 220-240 V, avec cinq pannes de rechange et un repose-fer métallique.",
+    "ja": "30W・220-240Vのはんだごて。予備こて先5本と金属製こて台付き。",
+    "ko": "30W, 220-240V 인두, 예비 팁 5개와 금속 받침대 포함.",
+    "id": "Solder 30W, 220-240V dengan lima mata cadangan dan dudukan logam.",
+    "ar": "كاوية لحام 30 واط، 220-240 فولت، مع خمسة رؤوس احتياطية ومسند معدني."
+  },
+  "BEST BST-102C Adjustable Soldering Iron": {
+    "es": "Soldador ajustable BEST BST-102C",
+    "pt": "Ferro de solda ajustável BEST BST-102C",
+    "fr": "Fer à souder réglable BEST BST-102C",
+    "ja": "BEST BST-102C 温度調整式はんだごて",
+    "ko": "BEST BST-102C 온도 조절 인두",
+    "id": "Solder Suhu Teratur BEST BST-102C",
+    "ar": "كاوية لحام قابلة للضبط BEST BST-102C"
+  },
+  "Soldering iron with five temperature settings from 280 to 480°C, 60W or 90W.": {
+    "es": "Soldador con cinco ajustes de temperatura de 280 a 480 °C, 60 W o 90 W.",
+    "pt": "Ferro de solda com cinco ajustes de temperatura de 280 a 480 °C, 60 W ou 90 W.",
+    "fr": "Fer à souder à cinq réglages de température de 280 à 480 °C, 60 W ou 90 W.",
+    "ja": "280〜480°Cの5段階温度設定付きはんだごて。60Wまたは90W。",
+    "ko": "280~480°C 5단계 온도 설정 인두, 60W 또는 90W.",
+    "id": "Solder dengan lima setelan suhu dari 280 hingga 480°C, 60W atau 90W.",
+    "ar": "كاوية لحام بخمسة إعدادات حرارة من 280 إلى 480 درجة مئوية، 60 أو 90 واط."
+  },
+  "Desoldering Wick CP Series 1.5 m": {
+    "es": "Malla desoldadora serie CP 1,5 m",
+    "pt": "Malha dessoldadora série CP 1,5 m",
+    "fr": "Tresse à dessouder série CP 1,5 m",
+    "ja": "はんだ吸取線 CPシリーズ 1.5m",
+    "ko": "솔더 위크 CP 시리즈 1.5 m",
+    "id": "Sumbu Penyedot Timah Seri CP 1,5 m",
+    "ar": "فتيل إزالة اللحام سلسلة CP بطول 1.5 م"
+  },
+  "Flat copper braid for removing solder, five widths, 1.5 m roll.": {
+    "es": "Trenza plana de cobre para retirar soldadura, cinco anchos, rollo de 1,5 m.",
+    "pt": "Trança plana de cobre para remover solda, cinco larguras, rolo de 1,5 m.",
+    "fr": "Tresse plate en cuivre pour retirer la soudure, cinq largeurs, rouleau de 1,5 m.",
+    "ja": "はんだ除去用の平編み銅線。5種類の幅、1.5m巻き。",
+    "ko": "납 제거용 평직 구리 편조선, 5가지 폭, 1.5 m 롤.",
+    "id": "Anyaman tembaga pipih untuk mengangkat timah, lima lebar, gulungan 1,5 m.",
+    "ar": "ضفيرة نحاسية مسطحة لإزالة اللحام، بخمسة عروض، لفة 1.5 م."
+  },
+  "Desoldering Wick Copper Braid 1.5 m": {
+    "es": "Malla desoldadora de cobre trenzado 1,5 m",
+    "pt": "Malha dessoldadora de cobre trançado 1,5 m",
+    "fr": "Tresse à dessouder en cuivre 1,5 m",
+    "ja": "はんだ吸取線 銅編組 1.5m",
+    "ko": "솔더 위크 구리 편조선 1.5 m",
+    "id": "Sumbu Penyedot Timah Anyaman Tembaga 1,5 m",
+    "ar": "فتيل إزالة لحام من النحاس المضفور بطول 1.5 م"
+  },
+  "Copper braid solder remover on a compact reel, five widths, 1.5 m roll.": {
+    "es": "Trenza de cobre para retirar soldadura en carrete compacto, cinco anchos, 1,5 m.",
+    "pt": "Trança de cobre para remover solda em carretel compacto, cinco larguras, 1,5 m.",
+    "fr": "Tresse en cuivre pour retirer la soudure, bobine compacte, cinq largeurs, 1,5 m.",
+    "ja": "コンパクトなリール入りの銅編組はんだ吸取線。5種類の幅、1.5m巻き。",
+    "ko": "소형 릴에 담긴 구리 편조 납 제거선, 5가지 폭, 1.5 m.",
+    "id": "Anyaman tembaga penyedot timah pada gulungan ringkas, lima lebar, 1,5 m.",
+    "ar": "ضفيرة نحاسية لإزالة اللحام على بكرة صغيرة، بخمسة عروض، بطول 1.5 م."
+  },
+  "Insulated Jumper Wire 0.02 mm, 40 m Reel": {
+    "es": "Hilo puente aislado 0,02 mm, carrete de 40 m",
+    "pt": "Fio jumper isolado 0,02 mm, carretel de 40 m",
+    "fr": "Fil de pontage isolé 0,02 mm, bobine de 40 m",
+    "ja": "絶縁ジャンパー線 0.02mm 40mリール",
+    "ko": "절연 점퍼 와이어 0.02 mm, 40 m 릴",
+    "id": "Kawat Jumper Berinsulasi 0,02 mm, Gulungan 40 m",
+    "ar": "سلك توصيل معزول 0.02 مم، بكرة 40 م"
+  },
+  "Ultra-fine insulated wire for phone motherboard and PCB trace repair.": {
+    "es": "Hilo aislado ultrafino para reparar pistas de PCB y placas base de móviles.",
+    "pt": "Fio isolado ultrafino para reparo de trilhas de PCB e placas-mãe de celulares.",
+    "fr": "Fil isolé ultrafin pour réparer les pistes de PCB et de cartes mères de téléphones.",
+    "ja": "スマートフォン基板やPCBのパターン修理用の極細絶縁線。",
+    "ko": "휴대폰 메인보드와 PCB 패턴 수리용 초극세 절연선.",
+    "id": "Kawat berinsulasi sangat halus untuk perbaikan jalur PCB dan motherboard ponsel.",
+    "ar": "سلك معزول فائق الدقة لإصلاح مسارات لوحات PCB ولوحات الهواتف."
+  },
+  "S120 Electronics Repair Mat 340 × 230 mm": {
+    "es": "Alfombrilla de reparación electrónica S120 340 × 230 mm",
+    "pt": "Tapete para reparo eletrônico S120 340 × 230 mm",
+    "fr": "Tapis de réparation électronique S120 340 × 230 mm",
+    "ja": "S120 電子機器修理マット 340 × 230 mm",
+    "ko": "S120 전자 수리 매트 340 × 230 mm",
+    "id": "Matras Reparasi Elektronik S120 340 × 230 mm",
+    "ar": "حصيرة إصلاح إلكترونيات S120 مقاس 340 × 230 مم"
+  },
+  "Blue repair mat with parts storage trays and a molded ruler.": {
+    "es": "Alfombrilla azul con bandejas para piezas y regla moldeada.",
+    "pt": "Tapete azul com bandejas para peças e régua moldada.",
+    "fr": "Tapis bleu avec bacs à pièces et règle moulée.",
+    "ja": "部品トレイと目盛り付きの青い修理マット。",
+    "ko": "부품 보관 트레이와 눈금자가 있는 파란색 수리 매트.",
+    "id": "Matras biru dengan baki komponen dan penggaris cetak.",
+    "ar": "حصيرة زرقاء بأحواض للقطع ومسطرة بارزة."
+  },
+  "S130 Silicone Repair Mat 350 × 250 mm": {
+    "es": "Alfombrilla de reparación de silicona S130 350 × 250 mm",
+    "pt": "Tapete de reparo de silicone S130 350 × 250 mm",
+    "fr": "Tapis de réparation en silicone S130 350 × 250 mm",
+    "ja": "S130 シリコン修理マット 350 × 250 mm",
+    "ko": "S130 실리콘 수리 매트 350 × 250 mm",
+    "id": "Matras Reparasi Silikon S130 350 × 250 mm",
+    "ar": "حصيرة إصلاح من السيليكون S130 مقاس 350 × 250 مم"
+  },
+  "Blue silicone mat with numbered screw compartments and parts trays.": {
+    "es": "Alfombrilla azul de silicona con casillas numeradas para tornillos y bandejas.",
+    "pt": "Tapete azul de silicone com compartimentos numerados para parafusos e bandejas.",
+    "fr": "Tapis bleu en silicone avec cases à vis numérotées et bacs à pièces.",
+    "ja": "番号付きネジ仕切りと部品トレイを備えた青いシリコンマット。",
+    "ko": "번호가 매겨진 나사 칸과 부품 트레이가 있는 파란색 실리콘 매트.",
+    "id": "Matras silikon biru dengan kotak sekrup bernomor dan baki komponen.",
+    "ar": "حصيرة سيليكون زرقاء بخانات مرقمة للبراغي وأحواض للقطع."
+  },
+  "BEST BST-1 Magnetic Project Mat 30 × 25 cm": {
+    "es": "Alfombrilla magnética de trabajo BEST BST-1 30 × 25 cm",
+    "pt": "Tapete magnético de trabalho BEST BST-1 30 × 25 cm",
+    "fr": "Tapis de travail magnétique BEST BST-1 30 × 25 cm",
+    "ja": "BEST BST-1 マグネット作業マット 30 × 25 cm",
+    "ko": "BEST BST-1 자석 작업 매트 30 × 25 cm",
+    "id": "Matras Kerja Magnetik BEST BST-1 30 × 25 cm",
+    "ar": "حصيرة عمل مغناطيسية BEST BST-1 مقاس 30 × 25 سم"
+  },
+  "Magnetic grid mat that keeps screws in order during phone repair.": {
+    "es": "Alfombrilla magnética con cuadrícula que mantiene los tornillos en orden al reparar móviles.",
+    "pt": "Tapete magnético quadriculado que mantém os parafusos em ordem no reparo de celulares.",
+    "fr": "Tapis magnétique quadrillé qui garde les vis en ordre pendant la réparation de téléphones.",
+    "ja": "スマートフォン修理中のネジを整理できる、マス目付きマグネットマット。",
+    "ko": "휴대폰 수리 중 나사를 순서대로 정리하는 격자형 자석 매트.",
+    "id": "Matras magnetik berpetak yang menjaga urutan sekrup saat memperbaiki ponsel.",
+    "ar": "حصيرة مغناطيسية مقسمة إلى مربعات تحفظ ترتيب البراغي أثناء إصلاح الهاتف."
+  },
+  "BEST BST-001D Adjustable PCB Holder": {
+    "es": "Soporte ajustable para PCB BEST BST-001D",
+    "pt": "Suporte ajustável para PCB BEST BST-001D",
+    "fr": "Support de PCB réglable BEST BST-001D",
+    "ja": "BEST BST-001D 調整式PCBホルダー",
+    "ko": "BEST BST-001D 조절식 PCB 홀더",
+    "id": "Penjepit PCB BEST BST-001D yang Dapat Disetel",
+    "ar": "حامل PCB قابل للضبط BEST BST-001D"
+  },
+  "Adjustable PCB clamp on a metal base with eight shaped recesses.": {
+    "es": "Mordaza ajustable para PCB con base metálica y ocho rebajes con forma.",
+    "pt": "Suporte ajustável para PCB com base metálica e oito rebaixos moldados.",
+    "fr": "Étau réglable pour PCB sur base métallique à huit empreintes.",
+    "ja": "8か所の成形くぼみがある金属ベースの調整式PCBクランプ。",
+    "ko": "8개의 성형 홈이 있는 금속 베이스의 조절식 PCB 클램프.",
+    "id": "Penjepit PCB yang dapat disetel dengan alas logam dan delapan cekungan.",
+    "ar": "مشبك PCB قابل للضبط على قاعدة معدنية بثمانية تجاويف."
+  },
+  "BEST BST-001C Adjustable PCB Holder": {
+    "es": "Soporte ajustable para PCB BEST BST-001C",
+    "pt": "Suporte ajustável para PCB BEST BST-001C",
+    "fr": "Support de PCB réglable BEST BST-001C",
+    "ja": "BEST BST-001C 調整式PCBホルダー",
+    "ko": "BEST BST-001C 조절식 PCB 홀더",
+    "id": "Penjepit PCB BEST BST-001C yang Dapat Disetel",
+    "ar": "حامل PCB قابل للضبط BEST BST-001C"
+  },
+  "Adjustable PCB clamp on a gold-color metal base.": {
+    "es": "Mordaza ajustable para PCB con base metálica de color dorado.",
+    "pt": "Suporte ajustável para PCB com base metálica dourada.",
+    "fr": "Étau réglable pour PCB sur base métallique dorée.",
+    "ja": "ゴールドカラーの金属ベースの調整式PCBクランプ。",
+    "ko": "골드 색상 금속 베이스의 조절식 PCB 클램프.",
+    "id": "Penjepit PCB yang dapat disetel dengan alas logam warna emas.",
+    "ar": "مشبك PCB قابل للضبط على قاعدة معدنية ذهبية اللون."
+  },
+  "BEST M001 Adjustable PCB Holder": {
+    "es": "Soporte ajustable para PCB BEST M001",
+    "pt": "Suporte ajustável para PCB BEST M001",
+    "fr": "Support de PCB réglable BEST M001",
+    "ja": "BEST M001 調整式PCBホルダー",
+    "ko": "BEST M001 조절식 PCB 홀더",
+    "id": "Penjepit PCB BEST M001 yang Dapat Disetel",
+    "ar": "حامل PCB قابل للضبط BEST M001"
+  },
+  "Adjustable PCB clamp on a green metal base with mounting holes.": {
+    "es": "Mordaza ajustable para PCB con base metálica verde y orificios de montaje.",
+    "pt": "Suporte ajustável para PCB com base metálica verde e furos de fixação.",
+    "fr": "Étau réglable pour PCB sur base métallique verte avec trous de fixation.",
+    "ja": "取付穴付きの緑色金属ベースの調整式PCBクランプ。",
+    "ko": "고정용 구멍이 있는 녹색 금속 베이스의 조절식 PCB 클램프.",
+    "id": "Penjepit PCB yang dapat disetel dengan alas logam hijau berlubang pemasangan.",
+    "ar": "مشبك PCB قابل للضبط على قاعدة معدنية خضراء بفتحات تثبيت."
+  },
+  "BEST M001A Adjustable PCB Holder": {
+    "es": "Soporte ajustable para PCB BEST M001A",
+    "pt": "Suporte ajustável para PCB BEST M001A",
+    "fr": "Support de PCB réglable BEST M001A",
+    "ja": "BEST M001A 調整式PCBホルダー",
+    "ko": "BEST M001A 조절식 PCB 홀더",
+    "id": "Penjepit PCB BEST M001A yang Dapat Disetel",
+    "ar": "حامل PCB قابل للضبط BEST M001A"
+  },
+  "Adjustable PCB clamp on a stainless-steel base with mounting holes.": {
+    "es": "Mordaza ajustable para PCB con base de acero inoxidable y orificios de montaje.",
+    "pt": "Suporte ajustável para PCB com base de aço inoxidável e furos de fixação.",
+    "fr": "Étau réglable pour PCB sur base en acier inoxydable avec trous de fixation.",
+    "ja": "取付穴付きステンレスベースの調整式PCBクランプ。",
+    "ko": "고정용 구멍이 있는 스테인리스 베이스의 조절식 PCB 클램프.",
+    "id": "Penjepit PCB yang dapat disetel dengan alas baja tahan karat berlubang pemasangan.",
+    "ar": "مشبك PCB قابل للضبط على قاعدة من الفولاذ المقاوم للصدأ بفتحات تثبيت."
+  },
+  "VETUS ESD Precision Tweezers (ESD-10 to ESD-17)": {
+    "es": "Pinzas de precisión VETUS ESD (ESD-10 a ESD-17)",
+    "pt": "Pinças de precisão VETUS ESD (ESD-10 a ESD-17)",
+    "fr": "Pinces de précision VETUS ESD (ESD-10 à ESD-17)",
+    "ja": "VETUS ESD 精密ピンセット（ESD-10〜ESD-17）",
+    "ko": "VETUS ESD 정밀 핀셋 (ESD-10 ~ ESD-17)",
+    "id": "Pinset Presisi VETUS ESD (ESD-10 hingga ESD-17)",
+    "ar": "ملاقط دقيقة VETUS ESD (من ESD-10 إلى ESD-17)"
+  },
+  "Anti-static, antimagnetic tweezers in eight models, sold individually.": {
+    "es": "Pinzas antiestáticas y antimagnéticas en ocho modelos, se venden por unidad.",
+    "pt": "Pinças antiestáticas e antimagnéticas em oito modelos, vendidas por unidade.",
+    "fr": "Pinces antistatiques et antimagnétiques en huit modèles, vendues à l’unité.",
+    "ja": "静電気防止・非磁性ピンセット。8モデル、1本単位で販売。",
+    "ko": "정전기 방지·비자성 핀셋, 8가지 모델, 개별 판매.",
+    "id": "Pinset antistatis dan antimagnetik dalam delapan model, dijual satuan.",
+    "ar": "ملاقط مضادة للكهرباء الساكنة والمغناطيسية بثمانية طرازات، تُباع منفردة."
+  },
+  "BEST Precision Tweezers (BST-10C to BST-17C)": {
+    "es": "Pinzas de precisión BEST (BST-10C a BST-17C)",
+    "pt": "Pinças de precisão BEST (BST-10C a BST-17C)",
+    "fr": "Pinces de précision BEST (BST-10C à BST-17C)",
+    "ja": "BEST 精密ピンセット（BST-10C〜BST-17C）",
+    "ko": "BEST 정밀 핀셋 (BST-10C ~ BST-17C)",
+    "id": "Pinset Presisi BEST (BST-10C hingga BST-17C)",
+    "ar": "ملاقط دقيقة BEST (من BST-10C إلى BST-17C)"
+  },
+  "Stainless-steel tweezers in eight models and colors, sold individually.": {
+    "es": "Pinzas de acero inoxidable en ocho modelos y colores, se venden por unidad.",
+    "pt": "Pinças de aço inoxidável em oito modelos e cores, vendidas por unidade.",
+    "fr": "Pinces en acier inoxydable en huit modèles et couleurs, vendues à l’unité.",
+    "ja": "ステンレス製ピンセット。8モデル・8色、1本単位で販売。",
+    "ko": "스테인리스 핀셋, 8가지 모델과 색상, 개별 판매.",
+    "id": "Pinset baja tahan karat dalam delapan model dan warna, dijual satuan.",
+    "ar": "ملاقط من الفولاذ المقاوم للصدأ بثمانية طرازات وألوان، تُباع منفردة."
+  },
+  "BEST DT-9205M Digital Multimeter": {
+    "es": "Multímetro digital BEST DT-9205M",
+    "pt": "Multímetro digital BEST DT-9205M",
+    "fr": "Multimètre numérique BEST DT-9205M",
+    "ja": "BEST DT-9205M デジタルマルチメーター",
+    "ko": "BEST DT-9205M 디지털 멀티미터",
+    "id": "Multimeter Digital BEST DT-9205M",
+    "ar": "جهاز قياس رقمي متعدد BEST DT-9205M"
+  },
+  "LCD multimeter for voltage, current, resistance and capacitance, with leads and battery.": {
+    "es": "Multímetro LCD para tensión, corriente, resistencia y capacitancia, con cables y pila.",
+    "pt": "Multímetro LCD para tensão, corrente, resistência e capacitância, com cabos e bateria.",
+    "fr": "Multimètre LCD pour tension, courant, résistance et capacité, avec cordons et pile.",
+    "ja": "電圧・電流・抵抗・静電容量を測定できるLCDマルチメーター。テストリードと電池付き。",
+    "ko": "전압·전류·저항·정전용량을 측정하는 LCD 멀티미터, 테스트 리드와 배터리 포함.",
+    "id": "Multimeter LCD untuk tegangan, arus, resistansi, dan kapasitansi, dengan kabel uji dan baterai.",
+    "ar": "جهاز قياس بشاشة LCD للجهد والتيار والمقاومة والسعة، مع أسلاك اختبار وبطارية."
+  },
+  "BEST BST-050-JP Multimeter Test Leads": {
+    "es": "Puntas de prueba para multímetro BEST BST-050-JP",
+    "pt": "Pontas de prova para multímetro BEST BST-050-JP",
+    "fr": "Cordons de mesure pour multimètre BEST BST-050-JP",
+    "ja": "BEST BST-050-JP マルチメーター用テストリード",
+    "ko": "BEST BST-050-JP 멀티미터 테스트 리드",
+    "id": "Kabel Uji Multimeter BEST BST-050-JP",
+    "ar": "أسلاك اختبار لجهاز القياس BEST BST-050-JP"
+  },
+  "Fine 0.1 mm needle probes on silicone cable, one red and black pair.": {
+    "es": "Puntas de aguja finas de 0,1 mm con cable de silicona, un par rojo y negro.",
+    "pt": "Pontas de agulha finas de 0,1 mm com cabo de silicone, um par vermelho e preto.",
+    "fr": "Pointes aiguilles fines de 0,1 mm sur câble silicone, une paire rouge et noire.",
+    "ja": "0.1mmの極細ニードルプローブとシリコンケーブル、赤黒1組。",
+    "ko": "0.1 mm 미세 니들 프로브와 실리콘 케이블, 빨강·검정 1쌍.",
+    "id": "Probe jarum halus 0,1 mm dengan kabel silikon, sepasang merah dan hitam.",
+    "ar": "مجسات إبرية دقيقة 0.1 مم بكابل سيليكون، زوج أحمر وأسود."
   }
 }

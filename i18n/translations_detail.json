@@ -1699,5 +1699,536 @@
     "ko": "<td>인두 팁 관리</td>",
     "id": "<td>Perawatan mata solder</td>",
     "ar": "<td>صيانة رؤوس الكاوية</td>"
+  },
+  "Lead-free tin-copper solder wire (Sn99.3Cu0.7) on a 50g reel for PCB assembly, electronics repair and terminal soldering. Choose a diameter of 0.6, 0.8, 1.0 or 2.0 mm.": {
+    "es": "Hilo de soldadura de estaño y cobre sin plomo (Sn99.3Cu0.7) en carrete de 50 g para montaje de PCB, reparación electrónica y soldadura de terminales. Elija un diámetro de 0,6, 0,8, 1,0 o 2,0 mm.",
+    "pt": "Fio de solda de estanho e cobre sem chumbo (Sn99.3Cu0.7) em carretel de 50 g para montagem de PCB, reparo eletrônico e soldagem de terminais. Escolha um diâmetro de 0,6, 0,8, 1,0 ou 2,0 mm.",
+    "fr": "Fil à souder étain-cuivre sans plomb (Sn99.3Cu0.7) en bobine de 50 g pour l’assemblage de PCB, la réparation électronique et le soudage de cosses. Choisissez un diamètre de 0,6, 0,8, 1,0 ou 2,0 mm.",
+    "ja": "PCB組立、電子機器修理、端子のはんだ付けに使える、50gリール入りの鉛フリー錫銅はんだ線（Sn99.3Cu0.7）。線径は0.6・0.8・1.0・2.0mmから選べます。",
+    "ko": "PCB 조립, 전자 수리, 단자 납땜용 무연 주석-구리 솔더 와이어(Sn99.3Cu0.7) 50g 릴입니다. 직경은 0.6, 0.8, 1.0, 2.0 mm 중에서 선택하세요.",
+    "id": "Kawat solder timah-tembaga bebas timbal (Sn99.3Cu0.7) dalam gulungan 50g untuk perakitan PCB, perbaikan elektronik, dan penyolderan terminal. Pilih diameter 0,6, 0,8, 1,0 atau 2,0 mm.",
+    "ar": "سلك لحام من القصدير والنحاس خالٍ من الرصاص (Sn99.3Cu0.7) على بكرة 50 غ لتجميع لوحات PCB وإصلاح الإلكترونيات ولحام الأطراف. اختر قطر 0.6 أو 0.8 أو 1.0 أو 2.0 مم."
+  },
+  "KEK 60/40 tin-lead solder wire with a 2.0% flux core, supplied as a 100g roll for PCB repair, assembly and cable soldering. Choose a diameter of 0.8, 1.0 or 1.2 mm.": {
+    "es": "Hilo de soldadura estaño-plomo KEK 60/40 con núcleo de flux al 2,0 %, en rollo de 100 g para reparación y montaje de PCB y soldadura de cables. Elija un diámetro de 0,8, 1,0 o 1,2 mm.",
+    "pt": "Fio de solda estanho-chumbo KEK 60/40 com núcleo de fluxo de 2,0%, em rolo de 100 g para reparo e montagem de PCB e soldagem de cabos. Escolha um diâmetro de 0,8, 1,0 ou 1,2 mm.",
+    "fr": "Fil à souder étain-plomb KEK 60/40 à âme de flux 2,0 %, en rouleau de 100 g pour la réparation et l’assemblage de PCB et le soudage de câbles. Choisissez un diamètre de 0,8, 1,0 ou 1,2 mm.",
+    "ja": "フラックス2.0%入りのKEK 60/40錫鉛はんだ線、100g巻き。PCBの修理・組立やケーブルのはんだ付けに。線径は0.8・1.0・1.2mmから選べます。",
+    "ko": "플럭스 2.0% 코어의 KEK 60/40 주석-납 솔더 와이어 100g 롤로, PCB 수리와 조립, 케이블 납땜에 사용합니다. 직경은 0.8, 1.0, 1.2 mm 중에서 선택하세요.",
+    "id": "Kawat solder timah-timbal KEK 60/40 dengan inti fluks 2,0%, gulungan 100g untuk perbaikan dan perakitan PCB serta penyolderan kabel. Pilih diameter 0,8, 1,0 atau 1,2 mm.",
+    "ar": "سلك لحام من القصدير والرصاص KEK 60/40 بقلب فلكس 2.0%، في لفة 100 غ لإصلاح وتجميع لوحات PCB ولحام الكابلات. اختر قطر 0.8 أو 1.0 أو 1.2 مم."
+  },
+  "The CJ-126 is a 30W corded soldering iron for PCB, wire and DIY repair work. It runs on 220-240V AC with an EU two-pin plug and comes with one fitted tip, five spare tips and a metal rest.": {
+    "es": "El CJ-126 es un soldador con cable de 30 W para trabajos de reparación de PCB, cables y bricolaje. Funciona a 220-240 V CA con enchufe europeo de dos clavijas e incluye una punta montada, cinco puntas de repuesto y un soporte metálico.",
+    "pt": "O CJ-126 é um ferro de solda com fio de 30 W para reparos em PCB, fios e trabalhos DIY. Funciona em 220-240 V CA com plugue europeu de dois pinos e acompanha uma ponta instalada, cinco pontas extras e um apoio metálico.",
+    "fr": "Le CJ-126 est un fer à souder filaire de 30 W pour la réparation de PCB, de câbles et le bricolage. Il fonctionne en 220-240 V CA avec une prise européenne à deux broches et est livré avec une panne montée, cinq pannes de rechange et un repose-fer métallique.",
+    "ja": "CJ-126は、PCB・配線・DIY修理に使える30Wの有線はんだごてです。AC 220-240V、EU 2ピンプラグ仕様で、装着済みこて先1本、予備こて先5本、金属製こて台が付属します。",
+    "ko": "CJ-126은 PCB, 전선, DIY 수리용 30W 유선 인두입니다. AC 220-240V, EU 2핀 플러그를 사용하며 장착된 팁 1개, 예비 팁 5개, 금속 받침대가 함께 제공됩니다.",
+    "id": "CJ-126 adalah solder berkabel 30W untuk perbaikan PCB, kabel, dan pekerjaan DIY. Bekerja pada 220-240V AC dengan colokan EU dua pin, dilengkapi satu mata terpasang, lima mata cadangan, dan dudukan logam.",
+    "ar": "‏CJ-126 كاوية لحام سلكية بقدرة 30 واط لإصلاح لوحات PCB والأسلاك والأعمال اليدوية. تعمل على 220-240 فولت تيار متردد بقابس أوروبي ذي دبوسين، وتأتي برأس مركّب وخمسة رؤوس احتياطية ومسند معدني."
+  },
+  "The BEST BST-102C soldering iron has an inline controller with five temperature settings: 280, 330, 380, 430 and 480°C. It comes in 60W and 90W versions for a 220V supply, with an EU plug and a foam grip. Check your supply voltage before use.": {
+    "es": "El soldador BEST BST-102C tiene un controlador en el cable con cinco ajustes de temperatura: 280, 330, 380, 430 y 480 °C. Hay versiones de 60 W y 90 W para 220 V, con enchufe europeo y mango de espuma. Compruebe la tensión de su red antes de usarlo.",
+    "pt": "O ferro de solda BEST BST-102C tem um controlador no cabo com cinco ajustes de temperatura: 280, 330, 380, 430 e 480 °C. Há versões de 60 W e 90 W para 220 V, com plugue europeu e empunhadura de espuma. Verifique a tensão da rede antes de usar.",
+    "fr": "Le fer à souder BEST BST-102C est équipé d’un boîtier de commande sur le câble avec cinq réglages de température : 280, 330, 380, 430 et 480 °C. Il existe en 60 W et 90 W pour une alimentation 220 V, avec prise européenne et poignée en mousse. Vérifiez la tension du secteur avant utilisation.",
+    "ja": "BEST BST-102Cは、コード途中のコントローラーで280・330・380・430・480°Cの5段階に温度を設定できるはんだごてです。220V用の60W版と90W版があり、EUプラグとフォームグリップ付き。使用前に電源電圧をご確認ください。",
+    "ko": "BEST BST-102C 인두는 케이블 중간의 컨트롤러로 280, 330, 380, 430, 480°C의 5단계 온도를 설정합니다. 220V용 60W와 90W 버전이 있으며 EU 플러그와 폼 그립을 갖췄습니다. 사용 전에 전원 전압을 확인하세요.",
+    "id": "Solder BEST BST-102C memiliki pengontrol pada kabel dengan lima setelan suhu: 280, 330, 380, 430, dan 480°C. Tersedia versi 60W dan 90W untuk listrik 220V, dengan colokan EU dan gagang busa. Periksa tegangan listrik Anda sebelum digunakan.",
+    "ar": "تأتي كاوية BEST BST-102C بوحدة تحكم على السلك بخمسة إعدادات حرارة: 280 و330 و380 و430 و480 درجة مئوية. تتوفر بنسختي 60 و90 واط لتغذية 220 فولت، مع قابس أوروبي ومقبض إسفنجي. تحقق من جهد الكهرباء لديك قبل الاستخدام."
+  },
+  "Flat woven copper braid for removing excess solder during PCB rework and electronics repair. The CP series comes in five widths from 1.5 to 3.5 mm (CP-1515 to CP-3515), with 1.5 m per roll in its own bag. One roll in the selected width.": {
+    "es": "Trenza plana de cobre para retirar el exceso de soldadura en retrabajo de PCB y reparación electrónica. La serie CP se ofrece en cinco anchos de 1,5 a 3,5 mm (CP-1515 a CP-3515), con 1,5 m por rollo y bolsa individual. Un rollo del ancho elegido.",
+    "pt": "Trança plana de cobre para remover o excesso de solda em retrabalho de PCB e reparo eletrônico. A série CP vem em cinco larguras de 1,5 a 3,5 mm (CP-1515 a CP-3515), com 1,5 m por rolo em embalagem individual. Um rolo na largura escolhida.",
+    "fr": "Tresse plate en cuivre pour retirer l’excès de soudure lors de la reprise de PCB et de la réparation électronique. La série CP existe en cinq largeurs de 1,5 à 3,5 mm (CP-1515 à CP-3515), à raison de 1,5 m par rouleau sous sachet individuel. Un rouleau dans la largeur choisie.",
+    "ja": "PCBのやり直しや電子機器修理で余分なはんだを除去する平編み銅線です。CPシリーズは幅1.5〜3.5mmの5種類（CP-1515〜CP-3515）、1巻1.5mの個別袋入り。選択した幅を1巻お届けします。",
+    "ko": "PCB 리워크와 전자 수리 시 남은 납을 제거하는 평직 구리 편조선입니다. CP 시리즈는 1.5~3.5 mm의 5가지 폭(CP-1515~CP-3515)으로, 롤당 1.5 m이며 개별 포장됩니다. 선택한 폭 1롤 구성입니다.",
+    "id": "Anyaman tembaga pipih untuk mengangkat sisa timah saat rework PCB dan perbaikan elektronik. Seri CP tersedia dalam lima lebar dari 1,5 hingga 3,5 mm (CP-1515 hingga CP-3515), 1,5 m per gulungan dalam kemasan sendiri. Satu gulungan sesuai lebar pilihan.",
+    "ar": "ضفيرة نحاسية مسطحة لإزالة اللحام الزائد أثناء إعادة العمل على لوحات PCB وإصلاح الإلكترونيات. تتوفر سلسلة CP بخمسة عروض من 1.5 إلى 3.5 مم (من CP-1515 إلى CP-3515)، بطول 1.5 م لكل لفة في كيس مستقل. لفة واحدة بالعرض المختار."
+  },
+  "Copper desoldering braid on a compact transparent reel, for clearing excess solder from pads and joints. Choose a width of 1.5, 2.0, 2.5, 3.0 or 3.5 mm; each roll is 1.5 m long. One roll in the selected width.": {
+    "es": "Trenza desoldadora de cobre en carrete compacto transparente para limpiar el exceso de soldadura de pads y uniones. Elija un ancho de 1,5, 2,0, 2,5, 3,0 o 3,5 mm; cada rollo mide 1,5 m. Un rollo del ancho elegido.",
+    "pt": "Trança dessoldadora de cobre em carretel compacto transparente para limpar o excesso de solda de pads e junções. Escolha uma largura de 1,5, 2,0, 2,5, 3,0 ou 3,5 mm; cada rolo tem 1,5 m. Um rolo na largura escolhida.",
+    "fr": "Tresse à dessouder en cuivre sur bobine compacte transparente, pour éliminer l’excès de soudure des pastilles et des joints. Choisissez une largeur de 1,5, 2,0, 2,5, 3,0 ou 3,5 mm ; chaque rouleau mesure 1,5 m. Un rouleau dans la largeur choisie.",
+    "ja": "透明でコンパクトなリールに入った銅製はんだ吸取線。パッドや接合部の余分なはんだを取り除きます。幅は1.5・2.0・2.5・3.0・3.5mmから選択、1巻1.5m。選択した幅を1巻お届けします。",
+    "ko": "투명한 소형 릴에 담긴 구리 납 제거 편조선으로, 패드와 접합부의 남은 납을 제거합니다. 폭은 1.5, 2.0, 2.5, 3.0, 3.5 mm 중에서 선택하며 롤당 길이는 1.5 m입니다. 선택한 폭 1롤 구성입니다.",
+    "id": "Anyaman tembaga penyedot timah pada gulungan ringkas transparan untuk membersihkan sisa timah dari pad dan sambungan. Pilih lebar 1,5, 2,0, 2,5, 3,0 atau 3,5 mm; panjang tiap gulungan 1,5 m. Satu gulungan sesuai lebar pilihan.",
+    "ar": "ضفيرة نحاسية لإزالة اللحام على بكرة شفافة صغيرة، لتنظيف اللحام الزائد من الوسائد والوصلات. اختر عرض 1.5 أو 2.0 أو 2.5 أو 3.0 أو 3.5 مم؛ طول كل لفة 1.5 م. لفة واحدة بالعرض المختار."
+  },
+  "Insulated 0.02 mm jumper wire on a 40 m reel for repairing broken traces and pad connections on phone motherboards and other PCBs. Suited to fine soldering under a microscope or magnifier.": {
+    "es": "Hilo puente aislado de 0,02 mm en carrete de 40 m para reparar pistas rotas y conexiones de pads en placas base de móviles y otras PCB. Indicado para soldadura fina con microscopio o lupa.",
+    "pt": "Fio jumper isolado de 0,02 mm em carretel de 40 m para reparar trilhas rompidas e conexões de pads em placas-mãe de celulares e outras PCB. Indicado para soldagem fina com microscópio ou lupa.",
+    "fr": "Fil de pontage isolé de 0,02 mm en bobine de 40 m pour réparer les pistes coupées et les connexions de pastilles sur les cartes mères de téléphones et autres PCB. Adapté au soudage fin sous microscope ou loupe.",
+    "ja": "スマートフォン基板などのPCBで、断線したパターンやパッドの接続を修理するための0.02mm絶縁ジャンパー線、40mリール入り。顕微鏡や拡大鏡を使う精密はんだ付けに適しています。",
+    "ko": "휴대폰 메인보드와 기타 PCB의 끊어진 패턴과 패드 연결을 수리하는 0.02 mm 절연 점퍼 와이어 40 m 릴입니다. 현미경이나 확대경을 사용하는 정밀 납땜에 적합합니다.",
+    "id": "Kawat jumper berinsulasi 0,02 mm pada gulungan 40 m untuk memperbaiki jalur putus dan sambungan pad pada motherboard ponsel dan PCB lainnya. Cocok untuk penyolderan halus di bawah mikroskop atau kaca pembesar.",
+    "ar": "سلك توصيل معزول بقطر 0.02 مم على بكرة 40 م لإصلاح المسارات المقطوعة ووصلات الوسائد في لوحات الهواتف ولوحات PCB الأخرى. مناسب للحام الدقيق تحت المجهر أو العدسة المكبرة."
+  },
+  "The S120 is a 340 × 230 mm work mat for phone and PCB repair. Trays along the edges keep screws and small parts sorted, and a ruler scale is molded into the surface. Mat only; tools and parts are not included.": {
+    "es": "La S120 es una alfombrilla de trabajo de 340 × 230 mm para reparar móviles y PCB. Las bandejas de los bordes mantienen ordenados los tornillos y las piezas pequeñas, y la superficie lleva una regla moldeada. Solo la alfombrilla; no incluye herramientas ni piezas.",
+    "pt": "O S120 é um tapete de trabalho de 340 × 230 mm para reparo de celulares e PCB. As bandejas nas bordas mantêm parafusos e peças pequenas organizados, e há uma régua moldada na superfície. Somente o tapete; ferramentas e peças não incluídas.",
+    "fr": "Le S120 est un tapis de travail de 340 × 230 mm pour la réparation de téléphones et de PCB. Les bacs sur les bords gardent vis et petites pièces triées, et une règle est moulée dans la surface. Tapis seul ; outils et pièces non inclus.",
+    "ja": "S120は、スマートフォンやPCBの修理に使う340 × 230 mmの作業マットです。縁のトレイでネジや小さな部品を整理でき、表面には目盛りが成形されています。マットのみの販売で、工具や部品は付属しません。",
+    "ko": "S120은 휴대폰과 PCB 수리용 340 × 230 mm 작업 매트입니다. 가장자리 트레이에 나사와 작은 부품을 정리할 수 있고 표면에 눈금자가 새겨져 있습니다. 매트만 제공되며 공구와 부품은 포함되지 않습니다.",
+    "id": "S120 adalah matras kerja 340 × 230 mm untuk perbaikan ponsel dan PCB. Baki di tepinya menjaga sekrup dan komponen kecil tetap tertata, dan skala penggaris tercetak di permukaannya. Hanya matras; alat dan komponen tidak termasuk.",
+    "ar": "‏S120 حصيرة عمل بمقاس 340 × 230 مم لإصلاح الهواتف ولوحات PCB. تحافظ الأحواض على الأطراف على ترتيب البراغي والقطع الصغيرة، مع مسطرة بارزة على السطح. الحصيرة فقط؛ لا تشمل الأدوات أو القطع."
+  },
+  "The S130 is a 350 × 250 mm silicone work mat for phone and PCB repair. Numbered compartments keep screws in order during disassembly, and separate trays hold small parts. Mat only; tools and parts are not included.": {
+    "es": "La S130 es una alfombrilla de silicona de 350 × 250 mm para reparar móviles y PCB. Las casillas numeradas mantienen los tornillos en orden durante el desmontaje y las bandejas separadas guardan las piezas pequeñas. Solo la alfombrilla; no incluye herramientas ni piezas.",
+    "pt": "O S130 é um tapete de silicone de 350 × 250 mm para reparo de celulares e PCB. Os compartimentos numerados mantêm os parafusos em ordem durante a desmontagem, e bandejas separadas guardam peças pequenas. Somente o tapete; ferramentas e peças não incluídas.",
+    "fr": "Le S130 est un tapis en silicone de 350 × 250 mm pour la réparation de téléphones et de PCB. Les cases numérotées gardent les vis dans l’ordre pendant le démontage, et des bacs séparés accueillent les petites pièces. Tapis seul ; outils et pièces non inclus.",
+    "ja": "S130は、スマートフォンやPCBの修理に使う350 × 250 mmのシリコン作業マットです。番号付きの仕切りで分解時のネジを順番どおりに保管でき、小さな部品は専用トレイに置けます。マットのみの販売で、工具や部品は付属しません。",
+    "ko": "S130은 휴대폰과 PCB 수리용 350 × 250 mm 실리콘 작업 매트입니다. 번호가 매겨진 칸에 분해한 나사를 순서대로 보관하고, 별도 트레이에 작은 부품을 둘 수 있습니다. 매트만 제공되며 공구와 부품은 포함되지 않습니다.",
+    "id": "S130 adalah matras kerja silikon 350 × 250 mm untuk perbaikan ponsel dan PCB. Kotak bernomor menjaga urutan sekrup saat pembongkaran, dan baki terpisah menampung komponen kecil. Hanya matras; alat dan komponen tidak termasuk.",
+    "ar": "‏S130 حصيرة عمل من السيليكون بمقاس 350 × 250 مم لإصلاح الهواتف ولوحات PCB. تحافظ الخانات المرقمة على ترتيب البراغي أثناء التفكيك، وتحفظ أحواض منفصلة القطع الصغيرة. الحصيرة فقط؛ لا تشمل الأدوات أو القطع."
+  },
+  "The BEST BST-1 is a 30 × 25 cm magnetic work mat divided into a grid. Place screws and small metal parts by section so they stay in order while you take a device apart and put it back together. Mat only; tools and parts are not included.": {
+    "es": "La BEST BST-1 es una alfombrilla magnética de 30 × 25 cm dividida en cuadrícula. Coloque los tornillos y las piezas metálicas pequeñas por secciones para que sigan en orden mientras desmonta y vuelve a montar un dispositivo. Solo la alfombrilla; no incluye herramientas ni piezas.",
+    "pt": "O BEST BST-1 é um tapete magnético de 30 × 25 cm dividido em quadrículas. Coloque parafusos e pequenas peças metálicas por seção para que fiquem em ordem enquanto você desmonta e remonta um aparelho. Somente o tapete; ferramentas e peças não incluídas.",
+    "fr": "Le BEST BST-1 est un tapis de travail magnétique de 30 × 25 cm divisé en quadrillage. Placez les vis et petites pièces métalliques par section pour qu’elles restent en ordre pendant le démontage et le remontage d’un appareil. Tapis seul ; outils et pièces non inclus.",
+    "ja": "BEST BST-1は、マス目で区切られた30 × 25 cmのマグネット作業マットです。ネジや小さな金属部品を区画ごとに置けば、分解から組み立てまで順番を保てます。マットのみの販売で、工具や部品は付属しません。",
+    "ko": "BEST BST-1은 격자로 나뉜 30 × 25 cm 자석 작업 매트입니다. 나사와 작은 금속 부품을 칸별로 놓으면 기기를 분해하고 다시 조립하는 동안 순서가 유지됩니다. 매트만 제공되며 공구와 부품은 포함되지 않습니다.",
+    "id": "BEST BST-1 adalah matras kerja magnetik 30 × 25 cm yang terbagi menjadi petak. Letakkan sekrup dan komponen logam kecil per petak agar tetap berurutan saat Anda membongkar dan merakit kembali perangkat. Hanya matras; alat dan komponen tidak termasuk.",
+    "ar": "‏BEST BST-1 حصيرة عمل مغناطيسية بمقاس 30 × 25 سم مقسمة إلى مربعات. ضع البراغي والقطع المعدنية الصغيرة في أقسامها لتبقى مرتبة أثناء تفكيك الجهاز وإعادة تجميعه. الحصيرة فقط؛ لا تشمل الأدوات أو القطع."
+  },
+  "The BEST BST-001D holds small boards steady for soldering and phone motherboard repair. Its spring-loaded arm and sliding clamps adjust to the board, and a metal screw sets the position. The metal base has eight shaped recesses and four feet. Supplied as one holder in a retail box.": {
+    "es": "El BEST BST-001D sujeta con firmeza placas pequeñas para soldar y reparar placas base de móviles. El brazo con resorte y las mordazas deslizantes se adaptan a la placa, y un tornillo metálico fija la posición. La base metálica tiene ocho rebajes con forma y cuatro patas. Se suministra un soporte en caja.",
+    "pt": "O BEST BST-001D mantém placas pequenas firmes para soldagem e reparo de placas-mãe de celulares. O braço com mola e as garras deslizantes se ajustam à placa, e um parafuso metálico fixa a posição. A base metálica tem oito rebaixos moldados e quatro pés. Fornecido como um suporte em caixa.",
+    "fr": "Le BEST BST-001D maintient fermement les petites cartes pour le soudage et la réparation de cartes mères de téléphones. Son bras à ressort et ses mâchoires coulissantes s’adaptent à la carte, et une vis métallique fixe la position. La base métallique comporte huit empreintes et quatre pieds. Livré à l’unité, en boîte.",
+    "ja": "BEST BST-001Dは、はんだ付けやスマートフォン基板の修理時に小型基板をしっかり固定するホルダーです。スプリング式アームとスライド式クランプを基板に合わせて調整し、金属製のネジで位置を固定します。金属ベースには8か所の成形くぼみと4つの脚があります。本体1個、化粧箱入り。",
+    "ko": "BEST BST-001D는 납땜과 휴대폰 메인보드 수리 시 작은 기판을 단단히 고정합니다. 스프링 암과 슬라이딩 클램프를 기판에 맞게 조절하고 금속 나사로 위치를 고정합니다. 금속 베이스에는 성형 홈 8개와 받침 4개가 있습니다. 홀더 1개가 박스 포장으로 제공됩니다.",
+    "id": "BEST BST-001D menahan papan kecil agar stabil saat menyolder dan memperbaiki motherboard ponsel. Lengan berpegas dan penjepit gesernya menyesuaikan dengan papan, dan sekrup logam mengunci posisinya. Alas logamnya memiliki delapan cekungan dan empat kaki. Dikirim satu unit dalam kotak.",
+    "ar": "يثبّت BEST BST-001D اللوحات الصغيرة بإحكام أثناء اللحام وإصلاح لوحات الهواتف. تتكيف ذراعه النابضية ومشابكه المنزلقة مع اللوحة، ويثبّت برغي معدني الموضع. تضم القاعدة المعدنية ثمانية تجاويف وأربع أقدام. يأتي حامل واحد داخل علبة."
+  },
+  "The BEST BST-001C holds small boards steady for soldering and phone motherboard repair. Its spring-loaded arm and sliding clamps adjust to the board, and a metal screw sets the position. The metal base has a gold-color finish. Supplied as one holder in a retail box.": {
+    "es": "El BEST BST-001C sujeta con firmeza placas pequeñas para soldar y reparar placas base de móviles. El brazo con resorte y las mordazas deslizantes se adaptan a la placa, y un tornillo metálico fija la posición. La base metálica tiene un acabado dorado. Se suministra un soporte en caja.",
+    "pt": "O BEST BST-001C mantém placas pequenas firmes para soldagem e reparo de placas-mãe de celulares. O braço com mola e as garras deslizantes se ajustam à placa, e um parafuso metálico fixa a posição. A base metálica tem acabamento dourado. Fornecido como um suporte em caixa.",
+    "fr": "Le BEST BST-001C maintient fermement les petites cartes pour le soudage et la réparation de cartes mères de téléphones. Son bras à ressort et ses mâchoires coulissantes s’adaptent à la carte, et une vis métallique fixe la position. La base métallique a une finition dorée. Livré à l’unité, en boîte.",
+    "ja": "BEST BST-001Cは、はんだ付けやスマートフォン基板の修理時に小型基板をしっかり固定するホルダーです。スプリング式アームとスライド式クランプを基板に合わせて調整し、金属製のネジで位置を固定します。金属ベースはゴールドカラー仕上げです。本体1個、化粧箱入り。",
+    "ko": "BEST BST-001C는 납땜과 휴대폰 메인보드 수리 시 작은 기판을 단단히 고정합니다. 스프링 암과 슬라이딩 클램프를 기판에 맞게 조절하고 금속 나사로 위치를 고정합니다. 금속 베이스는 골드 색상으로 마감되었습니다. 홀더 1개가 박스 포장으로 제공됩니다.",
+    "id": "BEST BST-001C menahan papan kecil agar stabil saat menyolder dan memperbaiki motherboard ponsel. Lengan berpegas dan penjepit gesernya menyesuaikan dengan papan, dan sekrup logam mengunci posisinya. Alas logamnya berwarna emas. Dikirim satu unit dalam kotak.",
+    "ar": "يثبّت BEST BST-001C اللوحات الصغيرة بإحكام أثناء اللحام وإصلاح لوحات الهواتف. تتكيف ذراعه النابضية ومشابكه المنزلقة مع اللوحة، ويثبّت برغي معدني الموضع. القاعدة المعدنية بلون ذهبي. يأتي حامل واحد داخل علبة."
+  },
+  "The BEST M001 holds small boards steady for soldering and phone motherboard repair. Its spring-loaded arm and sliding clamps adjust to the board, and a metal screw sets the position. The green metal base has mounting holes. Supplied as one holder in a retail box.": {
+    "es": "El BEST M001 sujeta con firmeza placas pequeñas para soldar y reparar placas base de móviles. El brazo con resorte y las mordazas deslizantes se adaptan a la placa, y un tornillo metálico fija la posición. La base metálica verde tiene orificios de montaje. Se suministra un soporte en caja.",
+    "pt": "O BEST M001 mantém placas pequenas firmes para soldagem e reparo de placas-mãe de celulares. O braço com mola e as garras deslizantes se ajustam à placa, e um parafuso metálico fixa a posição. A base metálica verde tem furos de fixação. Fornecido como um suporte em caixa.",
+    "fr": "Le BEST M001 maintient fermement les petites cartes pour le soudage et la réparation de cartes mères de téléphones. Son bras à ressort et ses mâchoires coulissantes s’adaptent à la carte, et une vis métallique fixe la position. La base métallique verte comporte des trous de fixation. Livré à l’unité, en boîte.",
+    "ja": "BEST M001は、はんだ付けやスマートフォン基板の修理時に小型基板をしっかり固定するホルダーです。スプリング式アームとスライド式クランプを基板に合わせて調整し、金属製のネジで位置を固定します。緑色の金属ベースには取付穴があります。本体1個、化粧箱入り。",
+    "ko": "BEST M001는 납땜과 휴대폰 메인보드 수리 시 작은 기판을 단단히 고정합니다. 스프링 암과 슬라이딩 클램프를 기판에 맞게 조절하고 금속 나사로 위치를 고정합니다. 녹색 금속 베이스에는 고정용 구멍이 있습니다. 홀더 1개가 박스 포장으로 제공됩니다.",
+    "id": "BEST M001 menahan papan kecil agar stabil saat menyolder dan memperbaiki motherboard ponsel. Lengan berpegas dan penjepit gesernya menyesuaikan dengan papan, dan sekrup logam mengunci posisinya. Alas logam hijaunya memiliki lubang pemasangan. Dikirim satu unit dalam kotak.",
+    "ar": "يثبّت BEST M001 اللوحات الصغيرة بإحكام أثناء اللحام وإصلاح لوحات الهواتف. تتكيف ذراعه النابضية ومشابكه المنزلقة مع اللوحة، ويثبّت برغي معدني الموضع. تضم القاعدة المعدنية الخضراء فتحات تثبيت. يأتي حامل واحد داخل علبة."
+  },
+  "The BEST M001A holds small boards steady for soldering and phone motherboard repair. Its spring-loaded arm and sliding clamps adjust to the board, and an adjustment knob sets the position. The stainless-steel base has mounting holes. Supplied as one holder in a retail box.": {
+    "es": "El BEST M001A sujeta con firmeza placas pequeñas para soldar y reparar placas base de móviles. El brazo con resorte y las mordazas deslizantes se adaptan a la placa, y una perilla de ajuste fija la posición. La base de acero inoxidable tiene orificios de montaje. Se suministra un soporte en caja.",
+    "pt": "O BEST M001A mantém placas pequenas firmes para soldagem e reparo de placas-mãe de celulares. O braço com mola e as garras deslizantes se ajustam à placa, e um botão de ajuste fixa a posição. A base de aço inoxidável tem furos de fixação. Fornecido como um suporte em caixa.",
+    "fr": "Le BEST M001A maintient fermement les petites cartes pour le soudage et la réparation de cartes mères de téléphones. Son bras à ressort et ses mâchoires coulissantes s’adaptent à la carte, et une molette de réglage fixe la position. La base en acier inoxydable comporte des trous de fixation. Livré à l’unité, en boîte.",
+    "ja": "BEST M001Aは、はんだ付けやスマートフォン基板の修理時に小型基板をしっかり固定するホルダーです。スプリング式アームとスライド式クランプを基板に合わせて調整し、調整ノブで位置を固定します。ステンレスベースには取付穴があります。本体1個、化粧箱入り。",
+    "ko": "BEST M001A는 납땜과 휴대폰 메인보드 수리 시 작은 기판을 단단히 고정합니다. 스프링 암과 슬라이딩 클램프를 기판에 맞게 조절하고 조절 노브로 위치를 고정합니다. 스테인리스 베이스에는 고정용 구멍이 있습니다. 홀더 1개가 박스 포장으로 제공됩니다.",
+    "id": "BEST M001A menahan papan kecil agar stabil saat menyolder dan memperbaiki motherboard ponsel. Lengan berpegas dan penjepit gesernya menyesuaikan dengan papan, dan kenop penyetel mengunci posisinya. Alas baja tahan karatnya memiliki lubang pemasangan. Dikirim satu unit dalam kotak.",
+    "ar": "يثبّت BEST M001A اللوحات الصغيرة بإحكام أثناء اللحام وإصلاح لوحات الهواتف. تتكيف ذراعه النابضية ومشابكه المنزلقة مع اللوحة، ويثبّت مقبض ضبط الموضع. تضم القاعدة الفولاذية المقاومة للصدأ فتحات تثبيت. يأتي حامل واحد داخل علبة."
+  },
+  "VETUS ESD tweezers for handling small components in PCB assembly and electronics repair. The eight models, ESD-10 to ESD-17, cover straight, flat, curved and angled tips and are about 110 to 140 mm long. Sold individually; tell us the model you need.": {
+    "es": "Pinzas VETUS ESD para manipular componentes pequeños en montaje de PCB y reparación electrónica. Los ocho modelos, de ESD-10 a ESD-17, incluyen puntas rectas, planas, curvas y en ángulo, con unos 110 a 140 mm de largo. Se venden por unidad; indíquenos el modelo que necesita.",
+    "pt": "Pinças VETUS ESD para manusear componentes pequenos em montagem de PCB e reparo eletrônico. Os oito modelos, de ESD-10 a ESD-17, têm pontas retas, planas, curvas e anguladas, com cerca de 110 a 140 mm de comprimento. Vendidas por unidade; informe o modelo desejado.",
+    "fr": "Pinces VETUS ESD pour manipuler de petits composants lors de l’assemblage de PCB et de la réparation électronique. Les huit modèles, de ESD-10 à ESD-17, offrent des pointes droites, plates, courbes et coudées, pour une longueur d’environ 110 à 140 mm. Vendues à l’unité ; indiquez-nous le modèle souhaité.",
+    "ja": "PCB組立や電子機器修理で小さな部品を扱うためのVETUS ESDピンセット。ESD-10〜ESD-17の8モデルに、ストレート・平型・曲げ・角度付きの先端があり、長さは約110〜140mmです。1本単位の販売ですので、ご希望のモデルをお知らせください。",
+    "ko": "PCB 조립과 전자 수리에서 작은 부품을 다루는 VETUS ESD 핀셋입니다. ESD-10부터 ESD-17까지 8가지 모델에 직선, 평면, 곡선, 각진 팁이 있으며 길이는 약 110~140 mm입니다. 개별 판매이므로 필요한 모델을 알려 주세요.",
+    "id": "Pinset VETUS ESD untuk menangani komponen kecil dalam perakitan PCB dan perbaikan elektronik. Delapan model, ESD-10 hingga ESD-17, mencakup ujung lurus, pipih, lengkung, dan bersudut dengan panjang sekitar 110 hingga 140 mm. Dijual satuan; beri tahu kami model yang Anda perlukan.",
+    "ar": "ملاقط VETUS ESD للتعامل مع المكونات الصغيرة في تجميع لوحات PCB وإصلاح الإلكترونيات. تشمل الطرازات الثمانية من ESD-10 إلى ESD-17 رؤوسًا مستقيمة ومسطحة ومنحنية ومائلة، بطول 110 إلى 140 مم تقريبًا. تُباع منفردة؛ أخبرنا بالطراز المطلوب."
+  },
+  "BEST stainless-steel precision tweezers for electronics, PCB assembly and other small parts. The eight models, BST-10C to BST-17C, cover straight, flat, curved and offset tips, each in its own color. Sold individually; tell us the model you need.": {
+    "es": "Pinzas de precisión BEST de acero inoxidable para electrónica, montaje de PCB y otras piezas pequeñas. Los ocho modelos, de BST-10C a BST-17C, incluyen puntas rectas, planas, curvas y acodadas, cada uno en su color. Se venden por unidad; indíquenos el modelo que necesita.",
+    "pt": "Pinças de precisão BEST de aço inoxidável para eletrônica, montagem de PCB e outras peças pequenas. Os oito modelos, de BST-10C a BST-17C, têm pontas retas, planas, curvas e deslocadas, cada um em sua cor. Vendidas por unidade; informe o modelo desejado.",
+    "fr": "Pinces de précision BEST en acier inoxydable pour l’électronique, l’assemblage de PCB et autres petites pièces. Les huit modèles, de BST-10C à BST-17C, offrent des pointes droites, plates, courbes et déportées, chacun dans sa couleur. Vendues à l’unité ; indiquez-nous le modèle souhaité.",
+    "ja": "電子機器、PCB組立、その他の小さな部品に使えるBESTのステンレス製精密ピンセット。BST-10C〜BST-17Cの8モデルに、ストレート・平型・曲げ・オフセットの先端があり、それぞれ色が異なります。1本単位の販売ですので、ご希望のモデルをお知らせください。",
+    "ko": "전자 부품, PCB 조립, 기타 작은 부품용 BEST 스테인리스 정밀 핀셋입니다. BST-10C부터 BST-17C까지 8가지 모델에 직선, 평면, 곡선, 오프셋 팁이 있으며 모델마다 색상이 다릅니다. 개별 판매이므로 필요한 모델을 알려 주세요.",
+    "id": "Pinset presisi BEST dari baja tahan karat untuk elektronik, perakitan PCB, dan komponen kecil lainnya. Delapan model, BST-10C hingga BST-17C, mencakup ujung lurus, pipih, lengkung, dan offset, masing-masing dengan warna sendiri. Dijual satuan; beri tahu kami model yang Anda perlukan.",
+    "ar": "ملاقط دقيقة BEST من الفولاذ المقاوم للصدأ للإلكترونيات وتجميع لوحات PCB والقطع الصغيرة الأخرى. تشمل الطرازات الثمانية من BST-10C إلى BST-17C رؤوسًا مستقيمة ومسطحة ومنحنية ومزاحة، ولكل طراز لونه. تُباع منفردة؛ أخبرنا بالطراز المطلوب."
+  },
+  "The BEST DT-9205M measures AC and DC voltage and current, resistance and capacitance, and tests diodes, continuity and transistors (hFE). It has a large LCD, a manual range dial and auto power off. Supplied with a pair of test leads and a 9V battery.": {
+    "es": "El BEST DT-9205M mide tensión y corriente CA y CC, resistencia y capacitancia, y comprueba diodos, continuidad y transistores (hFE). Tiene pantalla LCD grande, selector manual de rango y apagado automático. Incluye un par de cables de prueba y una pila de 9 V.",
+    "pt": "O BEST DT-9205M mede tensão e corrente CA e CC, resistência e capacitância, e testa diodos, continuidade e transistores (hFE). Tem visor LCD grande, seletor manual de escala e desligamento automático. Acompanha um par de cabos de teste e uma bateria de 9 V.",
+    "fr": "Le BEST DT-9205M mesure la tension et le courant CA et CC, la résistance et la capacité, et teste les diodes, la continuité et les transistors (hFE). Il dispose d’un grand écran LCD, d’un sélecteur de calibre manuel et de l’arrêt automatique. Livré avec une paire de cordons de mesure et une pile 9 V.",
+    "ja": "BEST DT-9205Mは、交流・直流の電圧と電流、抵抗、静電容量を測定し、ダイオード、導通、トランジスタ（hFE）のテストもできます。大型LCD、手動レンジ切替ダイヤル、オートパワーオフを搭載。テストリード1組と9V電池が付属します。",
+    "ko": "BEST DT-9205M은 교류·직류 전압과 전류, 저항, 정전용량을 측정하고 다이오드, 통전, 트랜지스터(hFE)도 테스트합니다. 대형 LCD, 수동 레인지 다이얼, 자동 전원 꺼짐 기능이 있습니다. 테스트 리드 1쌍과 9V 배터리가 제공됩니다.",
+    "id": "BEST DT-9205M mengukur tegangan dan arus AC serta DC, resistansi, dan kapasitansi, serta menguji dioda, kontinuitas, dan transistor (hFE). Memiliki layar LCD besar, dial rentang manual, dan mati otomatis. Dilengkapi sepasang kabel uji dan baterai 9V.",
+    "ar": "يقيس BEST DT-9205M الجهد والتيار المتردد والمستمر والمقاومة والسعة، ويختبر الدايودات والاستمرارية والترانزستورات (hFE). مزود بشاشة LCD كبيرة ومفتاح يدوي لاختيار المدى وإيقاف تلقائي. يأتي مع زوج من أسلاك الاختبار وبطارية 9 فولت."
+  },
+  "BEST BST-050-JP test leads have fine, replaceable needle probes for reaching small test points on PCBs. The silicone cable is about 76 cm long and ends in right-angle banana plugs. Supplied as one red and one black lead with protective caps; the multimeter is not included.": {
+    "es": "Las puntas de prueba BEST BST-050-JP tienen agujas finas y reemplazables para llegar a puntos de prueba pequeños en PCB. El cable de silicona mide unos 76 cm y termina en conectores banana acodados. Se suministra un cable rojo y uno negro con capuchones protectores; el multímetro no está incluido.",
+    "pt": "As pontas de prova BEST BST-050-JP têm agulhas finas e substituíveis para alcançar pontos de teste pequenos em PCB. O cabo de silicone tem cerca de 76 cm e termina em plugues banana em ângulo reto. Acompanha um cabo vermelho e um preto com capas protetoras; o multímetro não está incluído.",
+    "fr": "Les cordons BEST BST-050-JP ont des pointes aiguilles fines et remplaçables pour atteindre les petits points de test sur PCB. Le câble silicone mesure environ 76 cm et se termine par des fiches bananes coudées. Livrés par paire, un rouge et un noir, avec capuchons de protection ; multimètre non inclus.",
+    "ja": "BEST BST-050-JPテストリードは、交換可能な極細ニードルプローブでPCBの小さなテストポイントに届きます。シリコンケーブルは約76cmで、先端はL型バナナプラグ。保護キャップ付きの赤黒各1本のセットで、マルチメーターは付属しません。",
+    "ko": "BEST BST-050-JP 테스트 리드는 교체 가능한 미세 니들 프로브로 PCB의 작은 테스트 포인트에 닿을 수 있습니다. 실리콘 케이블 길이는 약 76 cm이며 끝은 L자형 바나나 플러그입니다. 보호 캡이 있는 빨강·검정 리드 각 1개로 구성되며 멀티미터는 포함되지 않습니다.",
+    "id": "Kabel uji BEST BST-050-JP memiliki probe jarum halus yang dapat diganti untuk menjangkau titik uji kecil pada PCB. Kabel silikonnya sepanjang sekitar 76 cm dan berujung steker banana siku. Berisi satu kabel merah dan satu hitam dengan tutup pelindung; multimeter tidak termasuk.",
+    "ar": "تأتي أسلاك الاختبار BEST BST-050-JP بمجسات إبرية دقيقة قابلة للاستبدال للوصول إلى نقاط الاختبار الصغيرة على لوحات PCB. يبلغ طول كابل السيليكون نحو 76 سم وينتهي بمقابس موزية بزاوية قائمة. تشمل سلكًا أحمر وآخر أسود مع أغطية واقية؛ جهاز القياس غير مشمول."
+  },
+  "<td>Power</td>": {
+    "es": "<td>Potencia</td>",
+    "pt": "<td>Potência</td>",
+    "fr": "<td>Puissance</td>",
+    "ja": "<td>消費電力</td>",
+    "ko": "<td>소비 전력</td>",
+    "id": "<td>Daya</td>",
+    "ar": "<td>القدرة</td>"
+  },
+  "<td>Voltage</td>": {
+    "es": "<td>Tensión</td>",
+    "pt": "<td>Tensão</td>",
+    "fr": "<td>Tension</td>",
+    "ja": "<td>電圧</td>",
+    "ko": "<td>전압</td>",
+    "id": "<td>Tegangan</td>",
+    "ar": "<td>الجهد</td>"
+  },
+  "<td>Plug</td>": {
+    "es": "<td>Enchufe</td>",
+    "pt": "<td>Plugue</td>",
+    "fr": "<td>Prise</td>",
+    "ja": "<td>プラグ</td>",
+    "ko": "<td>플러그</td>",
+    "id": "<td>Colokan</td>",
+    "ar": "<td>القابس</td>"
+  },
+  "<td>Width</td>": {
+    "es": "<td>Ancho</td>",
+    "pt": "<td>Largura</td>",
+    "fr": "<td>Largeur</td>",
+    "ja": "<td>幅</td>",
+    "ko": "<td>폭</td>",
+    "id": "<td>Lebar</td>",
+    "ar": "<td>العرض</td>"
+  },
+  "<td>Size</td>": {
+    "es": "<td>Tamaño</td>",
+    "pt": "<td>Tamanho</td>",
+    "fr": "<td>Dimensions</td>",
+    "ja": "<td>サイズ</td>",
+    "ko": "<td>크기</td>",
+    "id": "<td>Ukuran</td>",
+    "ar": "<td>المقاس</td>"
+  },
+  "<td>Base</td>": {
+    "es": "<td>Base</td>",
+    "pt": "<td>Base</td>",
+    "fr": "<td>Base</td>",
+    "ja": "<td>ベース</td>",
+    "ko": "<td>베이스</td>",
+    "id": "<td>Alas</td>",
+    "ar": "<td>القاعدة</td>"
+  },
+  "<td>Tips</td>": {
+    "es": "<td>Puntas</td>",
+    "pt": "<td>Pontas</td>",
+    "fr": "<td>Pointes</td>",
+    "ja": "<td>先端形状</td>",
+    "ko": "<td>팁 형태</td>",
+    "id": "<td>Ujung</td>",
+    "ar": "<td>الرؤوس</td>"
+  },
+  "<td>Measures</td>": {
+    "es": "<td>Mediciones</td>",
+    "pt": "<td>Medições</td>",
+    "fr": "<td>Mesures</td>",
+    "ja": "<td>測定項目</td>",
+    "ko": "<td>측정 항목</td>",
+    "id": "<td>Pengukuran</td>",
+    "ar": "<td>القياسات</td>"
+  },
+  "<td>Tip diameter</td>": {
+    "es": "<td>Diámetro de la punta</td>",
+    "pt": "<td>Diâmetro da ponta</td>",
+    "fr": "<td>Diamètre de la pointe</td>",
+    "ja": "<td>先端径</td>",
+    "ko": "<td>팁 직경</td>",
+    "id": "<td>Diameter ujung</td>",
+    "ar": "<td>قطر الرأس</td>"
+  },
+  "<td>Cable length</td>": {
+    "es": "<td>Longitud del cable</td>",
+    "pt": "<td>Comprimento do cabo</td>",
+    "fr": "<td>Longueur du câble</td>",
+    "ja": "<td>ケーブル長</td>",
+    "ko": "<td>케이블 길이</td>",
+    "id": "<td>Panjang kabel</td>",
+    "ar": "<td>طول الكابل</td>"
+  },
+  "<td>Flux (2.0%)</td>": {
+    "es": "<td>Flux (2,0 %)</td>",
+    "pt": "<td>Fluxo (2,0%)</td>",
+    "fr": "<td>Flux (2,0 %)</td>",
+    "ja": "<td>フラックス（2.0%）</td>",
+    "ko": "<td>플럭스 (2.0%)</td>",
+    "id": "<td>Fluks (2,0%)</td>",
+    "ar": "<td>فلكس (2.0%)</td>"
+  },
+  "<td>EU 2-pin</td>": {
+    "es": "<td>UE, 2 clavijas</td>",
+    "pt": "<td>UE, 2 pinos</td>",
+    "fr": "<td>UE, 2 broches</td>",
+    "ja": "<td>EU 2ピン</td>",
+    "ko": "<td>EU 2핀</td>",
+    "id": "<td>EU 2 pin</td>",
+    "ar": "<td>أوروبي بدبوسين</td>"
+  },
+  "<td>220 - 240V AC</td>": {
+    "es": "<td>220 - 240 V CA</td>",
+    "pt": "<td>220 - 240 V CA</td>",
+    "fr": "<td>220 - 240 V CA</td>",
+    "ja": "<td>AC 220 - 240V</td>",
+    "ko": "<td>AC 220 - 240V</td>",
+    "id": "<td>220 - 240V AC</td>",
+    "ar": "<td>220 - 240 فولت تيار متردد</td>"
+  },
+  "<td>280 - 480°C (5 settings)</td>": {
+    "es": "<td>280 - 480 °C (5 ajustes)</td>",
+    "pt": "<td>280 - 480 °C (5 ajustes)</td>",
+    "fr": "<td>280 - 480 °C (5 réglages)</td>",
+    "ja": "<td>280 - 480°C（5段階）</td>",
+    "ko": "<td>280 - 480°C (5단계)</td>",
+    "id": "<td>280 - 480°C (5 setelan)</td>",
+    "ar": "<td>280 - 480 درجة مئوية (5 إعدادات)</td>"
+  },
+  "<td>Iron + 5 spare tips + metal rest</td>": {
+    "es": "<td>Soldador + 5 puntas de repuesto + soporte metálico</td>",
+    "pt": "<td>Ferro + 5 pontas extras + apoio metálico</td>",
+    "fr": "<td>Fer + 5 pannes de rechange + repose-fer métallique</td>",
+    "ja": "<td>はんだごて＋予備こて先5本＋金属製こて台</td>",
+    "ko": "<td>인두 + 예비 팁 5개 + 금속 받침대</td>",
+    "id": "<td>Solder + 5 mata cadangan + dudukan logam</td>",
+    "ar": "<td>كاوية + 5 رؤوس احتياطية + مسند معدني</td>"
+  },
+  "<td>Desoldering braid</td>": {
+    "es": "<td>Malla desoldadora</td>",
+    "pt": "<td>Malha dessoldadora</td>",
+    "fr": "<td>Tresse à dessouder</td>",
+    "ja": "<td>はんだ吸取線</td>",
+    "ko": "<td>솔더 위크</td>",
+    "id": "<td>Sumbu penyedot timah</td>",
+    "ar": "<td>ضفيرة إزالة اللحام</td>"
+  },
+  "<td>Copper</td>": {
+    "es": "<td>Cobre</td>",
+    "pt": "<td>Cobre</td>",
+    "fr": "<td>Cuivre</td>",
+    "ja": "<td>銅</td>",
+    "ko": "<td>구리</td>",
+    "id": "<td>Tembaga</td>",
+    "ar": "<td>نحاس</td>"
+  },
+  "<td>1 roll (selected width)</td>": {
+    "es": "<td>1 rollo (ancho elegido)</td>",
+    "pt": "<td>1 rolo (largura escolhida)</td>",
+    "fr": "<td>1 rouleau (largeur choisie)</td>",
+    "ja": "<td>1巻（選択した幅）</td>",
+    "ko": "<td>1롤 (선택한 폭)</td>",
+    "id": "<td>1 gulungan (lebar pilihan)</td>",
+    "ar": "<td>لفة واحدة (بالعرض المختار)</td>"
+  },
+  "<td>PCB rework &amp; solder removal</td>": {
+    "es": "<td>Retrabajo de PCB y eliminación de soldadura</td>",
+    "pt": "<td>Retrabalho de PCB e remoção de solda</td>",
+    "fr": "<td>Reprise de PCB et retrait de soudure</td>",
+    "ja": "<td>PCBのやり直し・はんだ除去</td>",
+    "ko": "<td>PCB 리워크 및 납 제거</td>",
+    "id": "<td>Rework PCB &amp; pengangkatan timah</td>",
+    "ar": "<td>إعادة العمل على PCB وإزالة اللحام</td>"
+  },
+  "<td>Insulated jumper wire</td>": {
+    "es": "<td>Hilo puente aislado</td>",
+    "pt": "<td>Fio jumper isolado</td>",
+    "fr": "<td>Fil de pontage isolé</td>",
+    "ja": "<td>絶縁ジャンパー線</td>",
+    "ko": "<td>절연 점퍼 와이어</td>",
+    "id": "<td>Kawat jumper berinsulasi</td>",
+    "ar": "<td>سلك توصيل معزول</td>"
+  },
+  "<td>1 reel</td>": {
+    "es": "<td>1 carrete</td>",
+    "pt": "<td>1 carretel</td>",
+    "fr": "<td>1 bobine</td>",
+    "ja": "<td>1リール</td>",
+    "ko": "<td>1릴</td>",
+    "id": "<td>1 gulungan</td>",
+    "ar": "<td>بكرة واحدة</td>"
+  },
+  "<td>Phone motherboard &amp; PCB repair</td>": {
+    "es": "<td>Reparación de placas base de móviles y PCB</td>",
+    "pt": "<td>Reparo de placas-mãe de celulares e PCB</td>",
+    "fr": "<td>Réparation de cartes mères de téléphones et PCB</td>",
+    "ja": "<td>スマートフォン基板・PCBの修理</td>",
+    "ko": "<td>휴대폰 메인보드 및 PCB 수리</td>",
+    "id": "<td>Perbaikan motherboard ponsel &amp; PCB</td>",
+    "ar": "<td>إصلاح لوحات الهواتف وPCB</td>"
+  },
+  "<td>Phone &amp; PCB repair</td>": {
+    "es": "<td>Reparación de móviles y PCB</td>",
+    "pt": "<td>Reparo de celulares e PCB</td>",
+    "fr": "<td>Réparation de téléphones et PCB</td>",
+    "ja": "<td>スマートフォン・PCBの修理</td>",
+    "ko": "<td>휴대폰 및 PCB 수리</td>",
+    "id": "<td>Perbaikan ponsel &amp; PCB</td>",
+    "ar": "<td>إصلاح الهواتف وPCB</td>"
+  },
+  "<td>Repair mat</td>": {
+    "es": "<td>Alfombrilla de reparación</td>",
+    "pt": "<td>Tapete de reparo</td>",
+    "fr": "<td>Tapis de réparation</td>",
+    "ja": "<td>修理マット</td>",
+    "ko": "<td>수리 매트</td>",
+    "id": "<td>Matras reparasi</td>",
+    "ar": "<td>حصيرة إصلاح</td>"
+  },
+  "<td>Magnetic mat</td>": {
+    "es": "<td>Alfombrilla magnética</td>",
+    "pt": "<td>Tapete magnético</td>",
+    "fr": "<td>Tapis magnétique</td>",
+    "ja": "<td>マグネットマット</td>",
+    "ko": "<td>자석 매트</td>",
+    "id": "<td>Matras magnetik</td>",
+    "ar": "<td>حصيرة مغناطيسية</td>"
+  },
+  "<td>Silicone</td>": {
+    "es": "<td>Silicona</td>",
+    "pt": "<td>Silicone</td>",
+    "fr": "<td>Silicone</td>",
+    "ja": "<td>シリコン</td>",
+    "ko": "<td>실리콘</td>",
+    "id": "<td>Silikon</td>",
+    "ar": "<td>سيليكون</td>"
+  },
+  "<td>Adjustable PCB holder</td>": {
+    "es": "<td>Soporte ajustable para PCB</td>",
+    "pt": "<td>Suporte ajustável para PCB</td>",
+    "fr": "<td>Support de PCB réglable</td>",
+    "ja": "<td>調整式PCBホルダー</td>",
+    "ko": "<td>조절식 PCB 홀더</td>",
+    "id": "<td>Penjepit PCB yang dapat disetel</td>",
+    "ar": "<td>حامل PCB قابل للضبط</td>"
+  },
+  "<td>Metal, eight shaped recesses</td>": {
+    "es": "<td>Metal, ocho rebajes con forma</td>",
+    "pt": "<td>Metal, oito rebaixos moldados</td>",
+    "fr": "<td>Métal, huit empreintes</td>",
+    "ja": "<td>金属製、成形くぼみ8か所</td>",
+    "ko": "<td>금속, 성형 홈 8개</td>",
+    "id": "<td>Logam, delapan cekungan</td>",
+    "ar": "<td>معدن بثمانية تجاويف</td>"
+  },
+  "<td>Metal, gold color</td>": {
+    "es": "<td>Metal, color dorado</td>",
+    "pt": "<td>Metal, cor dourada</td>",
+    "fr": "<td>Métal, couleur dorée</td>",
+    "ja": "<td>金属製、ゴールドカラー</td>",
+    "ko": "<td>금속, 골드 색상</td>",
+    "id": "<td>Logam, warna emas</td>",
+    "ar": "<td>معدن بلون ذهبي</td>"
+  },
+  "<td>Metal, green</td>": {
+    "es": "<td>Metal, verde</td>",
+    "pt": "<td>Metal, verde</td>",
+    "fr": "<td>Métal, vert</td>",
+    "ja": "<td>金属製、緑</td>",
+    "ko": "<td>금속, 초록</td>",
+    "id": "<td>Logam, hijau</td>",
+    "ar": "<td>معدن أخضر</td>"
+  },
+  "<td>PCB holder + retail box</td>": {
+    "es": "<td>Soporte para PCB + caja</td>",
+    "pt": "<td>Suporte para PCB + caixa</td>",
+    "fr": "<td>Support de PCB + boîte</td>",
+    "ja": "<td>PCBホルダー＋化粧箱</td>",
+    "ko": "<td>PCB 홀더 + 박스</td>",
+    "id": "<td>Penjepit PCB + kotak</td>",
+    "ar": "<td>حامل PCB + علبة</td>"
+  },
+  "<td>Anti-static, antimagnetic tweezers</td>": {
+    "es": "<td>Pinzas antiestáticas y antimagnéticas</td>",
+    "pt": "<td>Pinças antiestáticas e antimagnéticas</td>",
+    "fr": "<td>Pinces antistatiques et antimagnétiques</td>",
+    "ja": "<td>静電気防止・非磁性ピンセット</td>",
+    "ko": "<td>정전기 방지·비자성 핀셋</td>",
+    "id": "<td>Pinset antistatis dan antimagnetik</td>",
+    "ar": "<td>ملاقط مضادة للكهرباء الساكنة والمغناطيسية</td>"
+  },
+  "<td>Straight / flat / curved / angled</td>": {
+    "es": "<td>Recta / plana / curva / en ángulo</td>",
+    "pt": "<td>Reta / plana / curva / angulada</td>",
+    "fr": "<td>Droite / plate / courbe / coudée</td>",
+    "ja": "<td>ストレート / 平型 / 曲げ / 角度付き</td>",
+    "ko": "<td>직선 / 평면 / 곡선 / 각진형</td>",
+    "id": "<td>Lurus / pipih / lengkung / bersudut</td>",
+    "ar": "<td>مستقيم / مسطح / منحنٍ / مائل</td>"
+  },
+  "<td>Straight / flat / curved / offset</td>": {
+    "es": "<td>Recta / plana / curva / acodada</td>",
+    "pt": "<td>Reta / plana / curva / deslocada</td>",
+    "fr": "<td>Droite / plate / courbe / déportée</td>",
+    "ja": "<td>ストレート / 平型 / 曲げ / オフセット</td>",
+    "ko": "<td>직선 / 평면 / 곡선 / 오프셋</td>",
+    "id": "<td>Lurus / pipih / lengkung / offset</td>",
+    "ar": "<td>مستقيم / مسطح / منحنٍ / مزاح</td>"
+  },
+  "<td>1 pc (selected model)</td>": {
+    "es": "<td>1 ud. (modelo elegido)</td>",
+    "pt": "<td>1 un. (modelo escolhido)</td>",
+    "fr": "<td>1 pièce (modèle choisi)</td>",
+    "ja": "<td>1本（選択したモデル）</td>",
+    "ko": "<td>1개 (선택한 모델)</td>",
+    "id": "<td>1 buah (model pilihan)</td>",
+    "ar": "<td>قطعة واحدة (الطراز المختار)</td>"
+  },
+  "<td>Digital multimeter</td>": {
+    "es": "<td>Multímetro digital</td>",
+    "pt": "<td>Multímetro digital</td>",
+    "fr": "<td>Multimètre numérique</td>",
+    "ja": "<td>デジタルマルチメーター</td>",
+    "ko": "<td>디지털 멀티미터</td>",
+    "id": "<td>Multimeter digital</td>",
+    "ar": "<td>جهاز قياس رقمي متعدد</td>"
+  },
+  "<td>Voltage / current / resistance / capacitance</td>": {
+    "es": "<td>Tensión / corriente / resistencia / capacitancia</td>",
+    "pt": "<td>Tensão / corrente / resistência / capacitância</td>",
+    "fr": "<td>Tension / courant / résistance / capacité</td>",
+    "ja": "<td>電圧 / 電流 / 抵抗 / 静電容量</td>",
+    "ko": "<td>전압 / 전류 / 저항 / 정전용량</td>",
+    "id": "<td>Tegangan / arus / resistansi / kapasitansi</td>",
+    "ar": "<td>الجهد / التيار / المقاومة / السعة</td>"
+  },
+  "<td>Multimeter + test leads + 9V battery</td>": {
+    "es": "<td>Multímetro + cables de prueba + pila de 9 V</td>",
+    "pt": "<td>Multímetro + cabos de teste + bateria de 9 V</td>",
+    "fr": "<td>Multimètre + cordons de mesure + pile 9 V</td>",
+    "ja": "<td>マルチメーター＋テストリード＋9V電池</td>",
+    "ko": "<td>멀티미터 + 테스트 리드 + 9V 배터리</td>",
+    "id": "<td>Multimeter + kabel uji + baterai 9V</td>",
+    "ar": "<td>جهاز قياس + أسلاك اختبار + بطارية 9 فولت</td>"
+  },
+  "<td>Multimeter test leads</td>": {
+    "es": "<td>Puntas de prueba para multímetro</td>",
+    "pt": "<td>Pontas de prova para multímetro</td>",
+    "fr": "<td>Cordons de mesure pour multimètre</td>",
+    "ja": "<td>マルチメーター用テストリード</td>",
+    "ko": "<td>멀티미터 테스트 리드</td>",
+    "id": "<td>Kabel uji multimeter</td>",
+    "ar": "<td>أسلاك اختبار لجهاز القياس</td>"
+  },
+  "<td>76 cm (30 in)</td>": {
+    "es": "<td>76 cm (30 pulg.)</td>",
+    "pt": "<td>76 cm (30 pol.)</td>",
+    "fr": "<td>76 cm (30 po)</td>",
+    "ja": "<td>76 cm（30インチ）</td>",
+    "ko": "<td>76 cm (30인치)</td>",
+    "id": "<td>76 cm (30 inci)</td>",
+    "ar": "<td>76 سم (30 بوصة)</td>"
+  },
+  "<td>1 red + 1 black lead</td>": {
+    "es": "<td>1 cable rojo + 1 negro</td>",
+    "pt": "<td>1 cabo vermelho + 1 preto</td>",
+    "fr": "<td>1 cordon rouge + 1 noir</td>",
+    "ja": "<td>赤1本＋黒1本</td>",
+    "ko": "<td>빨강 1개 + 검정 1개</td>",
+    "id": "<td>1 kabel merah + 1 hitam</td>",
+    "ar": "<td>سلك أحمر + سلك أسود</td>"
   }
 }
